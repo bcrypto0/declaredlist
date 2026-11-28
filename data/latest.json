@@ -1,13 +1,13 @@
 {
   "schema": "declaredlist/scan-1",
-  "scanStartedAt": "2026-11-27T16:34:00.445Z",
-  "scanFinishedAt": "2026-11-27T16:34:25.449Z",
-  "durationSeconds": 25,
+  "scanStartedAt": "2026-11-28T15:26:31.314Z",
+  "scanFinishedAt": "2026-11-28T15:26:55.410Z",
+  "durationSeconds": 24,
   "resumed": 0,
   "registry": "https://registry.modelcontextprotocol.io",
   "coverage": {
     "mode": "updated_since",
-    "since": "2026-11-26T14:48:36.818Z",
+    "since": "2026-11-27T14:34:00.445Z",
     "lastFullPass": {
       "startedAt": "2026-11-22T14:29:56.087Z",
       "finishedAt": "2026-11-22T14:41:39.039Z",
@@ -28,16 +28,16 @@
     "command": "check-listing --fetch-tools"
   },
   "counts": {
-    "listingsScanned": 2334,
-    "pages": 24,
+    "listingsScanned": 1872,
+    "pages": 19,
     "rowsWithoutName": 0,
-    "withPublisherMetadata": 75,
-    "pointersInListRead": 0,
-    "checked": 1,
-    "listed": 1,
+    "withPublisherMetadata": 55,
+    "pointersInListRead": 4,
+    "checked": 5,
+    "listed": 5,
     "withdrawn": 0,
     "byState": {
-      "verified": 1
+      "verified": 5
     }
   },
   "listings": [
@@ -51,8 +51,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/com.rtlpdf%2Farabic-pdf/versions/1.0.1",
       "pointerInList": true,
-      "checkedAt": "2026-11-27T16:34:23.491Z",
-      "durationMs": 1955,
+      "checkedAt": "2026-11-28T15:26:49.396Z",
+      "durationMs": 1961,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -199,6 +199,658 @@
           "method": "POST",
           "rpc": "tools/list",
           "url": "https://rtlpdf.com/mcp",
+          "status": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "dev.modelmarket/domains",
+      "version": "1.0.1",
+      "title": "Domain availability and quotes (demo)",
+      "description": "Is a .com/.net/.org name free, and a signed one-year quote. Demo seller, orders refused. Free.",
+      "websiteUrl": "https://modelmarket.dev/tools/",
+      "publishedAt": "2026-11-28T13:29:25.991479Z",
+      "registryStatus": "active",
+      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fdomains/versions/1.0.1",
+      "pointerInList": true,
+      "checkedAt": "2026-11-28T15:26:51.359Z",
+      "durationMs": 929,
+      "attempts": 1,
+      "state": "verified",
+      "exitCode": 0,
+      "reasons": [],
+      "pointer": {
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/domains/by-hash/d7de892805ff902c326b8b36de379187d130197ce9a1b8b4d6d3aa65433240ee.json",
+        "hash": "sha256:d7de892805ff902c326b8b36de379187d130197ce9a1b8b4d6d3aa65433240ee"
+      },
+      "declarationNamed": {
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/domains/by-hash/d7de892805ff902c326b8b36de379187d130197ce9a1b8b4d6d3aa65433240ee.json",
+        "hash": "sha256:d7de892805ff902c326b8b36de379187d130197ce9a1b8b4d6d3aa65433240ee",
+        "format": "addon-declaration/0.2",
+        "state": "valid"
+      },
+      "inForce": {
+        "source": "pointer",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/domains/by-hash/d7de892805ff902c326b8b36de379187d130197ce9a1b8b4d6d3aa65433240ee.json",
+        "hash": "sha256:d7de892805ff902c326b8b36de379187d130197ce9a1b8b4d6d3aa65433240ee",
+        "format": "addon-declaration/0.2",
+        "state": "valid"
+      },
+      "declaration": {
+        "of": "in_force",
+        "issuedAt": "2026-11-28T09:36:04Z",
+        "expiresAt": "2027-05-27T09:36:04Z",
+        "keyMethod": "http",
+        "keyDomain": "modelmarket.dev",
+        "keyId": "sha256:caff01d70193e8c6bd7e2eefd007705f5a6a0e29a48b479d5eec0a21f1ffffa2",
+        "alg": "ed25519",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://modelmarket.dev/tools/mcp/domains"
+          }
+        ],
+        "previous": null
+      },
+      "keySource": "http: https://modelmarket.dev/.well-known/mcp-registry-auth",
+      "keyRecord": "MCPv1 record, registry login key",
+      "keyId": "sha256:caff01d70193e8c6bd7e2eefd007705f5a6a0e29a48b479d5eec0a21f1ffffa2",
+      "alg": "ed25519",
+      "tools": {
+        "check": "run",
+        "result": "match",
+        "source": "remote",
+        "remote": "https://modelmarket.dev/tools/mcp/domains",
+        "protocolVersion": "2026-07-28",
+        "era": "modern",
+        "pages": 1,
+        "reason": null
+      },
+      "toolSetDigest": {
+        "contract": {
+          "result": "match",
+          "declared": "sha256-Ntsd25bm6pWVt2l9z5SdWPsICMJJ8Z4IUFfLU85wfJ8=",
+          "computed": "sha256-Ntsd25bm6pWVt2l9z5SdWPsICMJJ8Z4IUFfLU85wfJ8="
+        },
+        "extras": {
+          "result": "match",
+          "declared": "sha256-OoxyR4HOT1S9Bhn0stNPpv/p+en/2QBvFb8qHRLYnuU=",
+          "computed": "sha256-OoxyR4HOT1S9Bhn0stNPpv/p+en/2QBvFb8qHRLYnuU="
+        },
+        "comparable": true
+      },
+      "newer": [
+        {
+          "path": "versions/1.0.1.json",
+          "result": "absent",
+          "hash": null,
+          "format": null,
+          "reason": "HTTP 404"
+        },
+        {
+          "path": "latest.json",
+          "result": "absent",
+          "hash": null,
+          "format": null,
+          "reason": "HTTP 404"
+        }
+      ],
+      "chain": [
+        {
+          "hash": "sha256:d7de892805ff902c326b8b36de379187d130197ce9a1b8b4d6d3aa65433240ee",
+          "format": "addon-declaration/0.2",
+          "issuedAt": "2026-11-28T09:36:04Z"
+        }
+      ],
+      "checked": [
+        "the served declaration is the one the listing names (its declaration hash equals the pointer hash)",
+        "the listing name and version equal the declaration's",
+        "the listing's remotes equal the declared remotes (https://modelmarket.dev/tools/mcp/domains)",
+        "name: namespace covered by an http key at modelmarket.dev",
+        "signature",
+        "time window",
+        "tool set digest (mcp-tool-set-digest/1): contract and extras"
+      ],
+      "notChecked": [
+        "chain link (this declaration names no previous declaration)"
+      ],
+      "notes": [],
+      "requests": [
+        {
+          "purpose": "registry listing",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fdomains/versions/1.0.1",
+          "status": 200,
+          "error": null
+        },
+        {
+          "purpose": "declaration named by the listing",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/domains/by-hash/d7de892805ff902c326b8b36de379187d130197ce9a1b8b4d6d3aa65433240ee.json",
+          "status": 200,
+          "error": null
+        },
+        {
+          "purpose": "key lookup (http)",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://modelmarket.dev/.well-known/mcp-registry-auth",
+          "status": 200,
+          "error": null
+        },
+        {
+          "purpose": "newer declaration (versions/1.0.1.json)",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/domains/versions/1.0.1.json",
+          "status": 404,
+          "error": null
+        },
+        {
+          "purpose": "newer declaration (latest.json)",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/domains/latest.json",
+          "status": 404,
+          "error": null
+        },
+        {
+          "purpose": "mcp tools/list",
+          "method": "POST",
+          "rpc": "tools/list",
+          "url": "https://modelmarket.dev/tools/mcp/domains",
+          "status": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "dev.modelmarket/emporion",
+      "version": "1.0.1",
+      "title": "EMPORION — business facts from public registers",
+      "description": "EU VAT and EORI checks, sanctions screening, company and LEI lookup, ECB rates. Free, no key.",
+      "websiteUrl": "https://modelmarket.dev/tools/",
+      "publishedAt": "2026-11-28T13:29:26.149193Z",
+      "registryStatus": "active",
+      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Femporion/versions/1.0.1",
+      "pointerInList": true,
+      "checkedAt": "2026-11-28T15:26:52.289Z",
+      "durationMs": 1261,
+      "attempts": 1,
+      "state": "verified",
+      "exitCode": 0,
+      "reasons": [],
+      "pointer": {
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/emporion/by-hash/ec734906e253e36f37dc8c8ca10abfc57ddecd01726eae80b2885e847c6f1308.json",
+        "hash": "sha256:ec734906e253e36f37dc8c8ca10abfc57ddecd01726eae80b2885e847c6f1308"
+      },
+      "declarationNamed": {
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/emporion/by-hash/ec734906e253e36f37dc8c8ca10abfc57ddecd01726eae80b2885e847c6f1308.json",
+        "hash": "sha256:ec734906e253e36f37dc8c8ca10abfc57ddecd01726eae80b2885e847c6f1308",
+        "format": "addon-declaration/0.2",
+        "state": "valid"
+      },
+      "inForce": {
+        "source": "pointer",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/emporion/by-hash/ec734906e253e36f37dc8c8ca10abfc57ddecd01726eae80b2885e847c6f1308.json",
+        "hash": "sha256:ec734906e253e36f37dc8c8ca10abfc57ddecd01726eae80b2885e847c6f1308",
+        "format": "addon-declaration/0.2",
+        "state": "valid"
+      },
+      "declaration": {
+        "of": "in_force",
+        "issuedAt": "2026-11-28T09:36:04Z",
+        "expiresAt": "2027-05-27T09:36:04Z",
+        "keyMethod": "http",
+        "keyDomain": "modelmarket.dev",
+        "keyId": "sha256:caff01d70193e8c6bd7e2eefd007705f5a6a0e29a48b479d5eec0a21f1ffffa2",
+        "alg": "ed25519",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://modelmarket.dev/tools/mcp/emporion"
+          }
+        ],
+        "previous": null
+      },
+      "keySource": "http: https://modelmarket.dev/.well-known/mcp-registry-auth",
+      "keyRecord": "MCPv1 record, registry login key",
+      "keyId": "sha256:caff01d70193e8c6bd7e2eefd007705f5a6a0e29a48b479d5eec0a21f1ffffa2",
+      "alg": "ed25519",
+      "tools": {
+        "check": "run",
+        "result": "match",
+        "source": "remote",
+        "remote": "https://modelmarket.dev/tools/mcp/emporion",
+        "protocolVersion": "2026-07-28",
+        "era": "modern",
+        "pages": 1,
+        "reason": null
+      },
+      "toolSetDigest": {
+        "contract": {
+          "result": "match",
+          "declared": "sha256-rsfdT6S9O2pxcBdmp4qaH39LUfhZgHS8uINCn0Mcars=",
+          "computed": "sha256-rsfdT6S9O2pxcBdmp4qaH39LUfhZgHS8uINCn0Mcars="
+        },
+        "extras": {
+          "result": "match",
+          "declared": "sha256-AIb1aqCTdW9NoI6DuMrl13u8ayEvsKyrkZN6TWx65FE=",
+          "computed": "sha256-AIb1aqCTdW9NoI6DuMrl13u8ayEvsKyrkZN6TWx65FE="
+        },
+        "comparable": true
+      },
+      "newer": [
+        {
+          "path": "versions/1.0.1.json",
+          "result": "absent",
+          "hash": null,
+          "format": null,
+          "reason": "HTTP 404"
+        },
+        {
+          "path": "latest.json",
+          "result": "absent",
+          "hash": null,
+          "format": null,
+          "reason": "HTTP 404"
+        }
+      ],
+      "chain": [
+        {
+          "hash": "sha256:ec734906e253e36f37dc8c8ca10abfc57ddecd01726eae80b2885e847c6f1308",
+          "format": "addon-declaration/0.2",
+          "issuedAt": "2026-11-28T09:36:04Z"
+        }
+      ],
+      "checked": [
+        "the served declaration is the one the listing names (its declaration hash equals the pointer hash)",
+        "the listing name and version equal the declaration's",
+        "the listing's remotes equal the declared remotes (https://modelmarket.dev/tools/mcp/emporion)",
+        "name: namespace covered by an http key at modelmarket.dev",
+        "signature",
+        "time window",
+        "tool set digest (mcp-tool-set-digest/1): contract and extras"
+      ],
+      "notChecked": [
+        "chain link (this declaration names no previous declaration)"
+      ],
+      "notes": [],
+      "requests": [
+        {
+          "purpose": "registry listing",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Femporion/versions/1.0.1",
+          "status": 200,
+          "error": null
+        },
+        {
+          "purpose": "declaration named by the listing",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/emporion/by-hash/ec734906e253e36f37dc8c8ca10abfc57ddecd01726eae80b2885e847c6f1308.json",
+          "status": 200,
+          "error": null
+        },
+        {
+          "purpose": "key lookup (http)",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://modelmarket.dev/.well-known/mcp-registry-auth",
+          "status": 200,
+          "error": null
+        },
+        {
+          "purpose": "newer declaration (versions/1.0.1.json)",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/emporion/versions/1.0.1.json",
+          "status": 404,
+          "error": null
+        },
+        {
+          "purpose": "newer declaration (latest.json)",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/emporion/latest.json",
+          "status": 404,
+          "error": null
+        },
+        {
+          "purpose": "mcp tools/list",
+          "method": "POST",
+          "rpc": "tools/list",
+          "url": "https://modelmarket.dev/tools/mcp/emporion",
+          "status": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "dev.modelmarket/mcp-security",
+      "version": "1.0.1",
+      "title": "MCP security checks — WARDEN and HISTOR",
+      "description": "Scan MCP tool definitions for poisoning, look up server history, count tool-list tokens. Free.",
+      "websiteUrl": "https://modelmarket.dev/tools/",
+      "publishedAt": "2026-11-28T13:29:26.309927Z",
+      "registryStatus": "active",
+      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fmcp-security/versions/1.0.1",
+      "pointerInList": true,
+      "checkedAt": "2026-11-28T15:26:53.551Z",
+      "durationMs": 699,
+      "attempts": 1,
+      "state": "verified",
+      "exitCode": 0,
+      "reasons": [],
+      "pointer": {
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/mcp-security/by-hash/1d94542bdf498c3a56df6d1a02152f7ffda85fb54bc043e275eb22769a6b570a.json",
+        "hash": "sha256:1d94542bdf498c3a56df6d1a02152f7ffda85fb54bc043e275eb22769a6b570a"
+      },
+      "declarationNamed": {
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/mcp-security/by-hash/1d94542bdf498c3a56df6d1a02152f7ffda85fb54bc043e275eb22769a6b570a.json",
+        "hash": "sha256:1d94542bdf498c3a56df6d1a02152f7ffda85fb54bc043e275eb22769a6b570a",
+        "format": "addon-declaration/0.2",
+        "state": "valid"
+      },
+      "inForce": {
+        "source": "pointer",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/mcp-security/by-hash/1d94542bdf498c3a56df6d1a02152f7ffda85fb54bc043e275eb22769a6b570a.json",
+        "hash": "sha256:1d94542bdf498c3a56df6d1a02152f7ffda85fb54bc043e275eb22769a6b570a",
+        "format": "addon-declaration/0.2",
+        "state": "valid"
+      },
+      "declaration": {
+        "of": "in_force",
+        "issuedAt": "2026-11-28T09:36:04Z",
+        "expiresAt": "2027-05-27T09:36:04Z",
+        "keyMethod": "http",
+        "keyDomain": "modelmarket.dev",
+        "keyId": "sha256:caff01d70193e8c6bd7e2eefd007705f5a6a0e29a48b479d5eec0a21f1ffffa2",
+        "alg": "ed25519",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://modelmarket.dev/tools/mcp/security"
+          }
+        ],
+        "previous": null
+      },
+      "keySource": "http: https://modelmarket.dev/.well-known/mcp-registry-auth",
+      "keyRecord": "MCPv1 record, registry login key",
+      "keyId": "sha256:caff01d70193e8c6bd7e2eefd007705f5a6a0e29a48b479d5eec0a21f1ffffa2",
+      "alg": "ed25519",
+      "tools": {
+        "check": "run",
+        "result": "match",
+        "source": "remote",
+        "remote": "https://modelmarket.dev/tools/mcp/security",
+        "protocolVersion": "2026-07-28",
+        "era": "modern",
+        "pages": 1,
+        "reason": null
+      },
+      "toolSetDigest": {
+        "contract": {
+          "result": "match",
+          "declared": "sha256-8HFOTjtMz8c/IXz4WSX8Rk+1ohUxlM4cTGpOOxLMORc=",
+          "computed": "sha256-8HFOTjtMz8c/IXz4WSX8Rk+1ohUxlM4cTGpOOxLMORc="
+        },
+        "extras": {
+          "result": "match",
+          "declared": "sha256-EFzYBswp/zu/2rO0iI7Q26cnAoxmjdnEE+9lyzlwSqc=",
+          "computed": "sha256-EFzYBswp/zu/2rO0iI7Q26cnAoxmjdnEE+9lyzlwSqc="
+        },
+        "comparable": true
+      },
+      "newer": [
+        {
+          "path": "versions/1.0.1.json",
+          "result": "absent",
+          "hash": null,
+          "format": null,
+          "reason": "HTTP 404"
+        },
+        {
+          "path": "latest.json",
+          "result": "absent",
+          "hash": null,
+          "format": null,
+          "reason": "HTTP 404"
+        }
+      ],
+      "chain": [
+        {
+          "hash": "sha256:1d94542bdf498c3a56df6d1a02152f7ffda85fb54bc043e275eb22769a6b570a",
+          "format": "addon-declaration/0.2",
+          "issuedAt": "2026-11-28T09:36:04Z"
+        }
+      ],
+      "checked": [
+        "the served declaration is the one the listing names (its declaration hash equals the pointer hash)",
+        "the listing name and version equal the declaration's",
+        "the listing's remotes equal the declared remotes (https://modelmarket.dev/tools/mcp/security)",
+        "name: namespace covered by an http key at modelmarket.dev",
+        "signature",
+        "time window",
+        "tool set digest (mcp-tool-set-digest/1): contract and extras"
+      ],
+      "notChecked": [
+        "chain link (this declaration names no previous declaration)"
+      ],
+      "notes": [],
+      "requests": [
+        {
+          "purpose": "registry listing",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fmcp-security/versions/1.0.1",
+          "status": 200,
+          "error": null
+        },
+        {
+          "purpose": "declaration named by the listing",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/mcp-security/by-hash/1d94542bdf498c3a56df6d1a02152f7ffda85fb54bc043e275eb22769a6b570a.json",
+          "status": 200,
+          "error": null
+        },
+        {
+          "purpose": "key lookup (http)",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://modelmarket.dev/.well-known/mcp-registry-auth",
+          "status": 200,
+          "error": null
+        },
+        {
+          "purpose": "newer declaration (versions/1.0.1.json)",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/mcp-security/versions/1.0.1.json",
+          "status": 404,
+          "error": null
+        },
+        {
+          "purpose": "newer declaration (latest.json)",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/mcp-security/latest.json",
+          "status": 404,
+          "error": null
+        },
+        {
+          "purpose": "mcp tools/list",
+          "method": "POST",
+          "rpc": "tools/list",
+          "url": "https://modelmarket.dev/tools/mcp/security",
+          "status": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "dev.modelmarket/weather",
+      "version": "1.0.1",
+      "title": "Live weather and air quality (GAIA)",
+      "description": "Weather, air quality and nearest live sensors anywhere, each with a signed receipt. Free, no key.",
+      "websiteUrl": "https://modelmarket.dev/tools/",
+      "publishedAt": "2026-11-28T13:29:27.671808Z",
+      "registryStatus": "active",
+      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fweather/versions/1.0.1",
+      "pointerInList": true,
+      "checkedAt": "2026-11-28T15:26:54.251Z",
+      "durationMs": 1158,
+      "attempts": 1,
+      "state": "verified",
+      "exitCode": 0,
+      "reasons": [],
+      "pointer": {
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/weather/by-hash/bc425d0867fc0225185af0826825b6b262544ac0637fee973b8b95e44a4937fb.json",
+        "hash": "sha256:bc425d0867fc0225185af0826825b6b262544ac0637fee973b8b95e44a4937fb"
+      },
+      "declarationNamed": {
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/weather/by-hash/bc425d0867fc0225185af0826825b6b262544ac0637fee973b8b95e44a4937fb.json",
+        "hash": "sha256:bc425d0867fc0225185af0826825b6b262544ac0637fee973b8b95e44a4937fb",
+        "format": "addon-declaration/0.2",
+        "state": "valid"
+      },
+      "inForce": {
+        "source": "pointer",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/weather/by-hash/bc425d0867fc0225185af0826825b6b262544ac0637fee973b8b95e44a4937fb.json",
+        "hash": "sha256:bc425d0867fc0225185af0826825b6b262544ac0637fee973b8b95e44a4937fb",
+        "format": "addon-declaration/0.2",
+        "state": "valid"
+      },
+      "declaration": {
+        "of": "in_force",
+        "issuedAt": "2026-11-28T09:36:04Z",
+        "expiresAt": "2027-05-27T09:36:04Z",
+        "keyMethod": "http",
+        "keyDomain": "modelmarket.dev",
+        "keyId": "sha256:caff01d70193e8c6bd7e2eefd007705f5a6a0e29a48b479d5eec0a21f1ffffa2",
+        "alg": "ed25519",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://modelmarket.dev/tools/mcp/weather"
+          }
+        ],
+        "previous": null
+      },
+      "keySource": "http: https://modelmarket.dev/.well-known/mcp-registry-auth",
+      "keyRecord": "MCPv1 record, registry login key",
+      "keyId": "sha256:caff01d70193e8c6bd7e2eefd007705f5a6a0e29a48b479d5eec0a21f1ffffa2",
+      "alg": "ed25519",
+      "tools": {
+        "check": "run",
+        "result": "match",
+        "source": "remote",
+        "remote": "https://modelmarket.dev/tools/mcp/weather",
+        "protocolVersion": "2026-07-28",
+        "era": "modern",
+        "pages": 1,
+        "reason": null
+      },
+      "toolSetDigest": {
+        "contract": {
+          "result": "match",
+          "declared": "sha256-RCJXRPTiLGIRKcysKzXRNIXUd3TvQb7gxi5/1DQCCZc=",
+          "computed": "sha256-RCJXRPTiLGIRKcysKzXRNIXUd3TvQb7gxi5/1DQCCZc="
+        },
+        "extras": {
+          "result": "match",
+          "declared": "sha256-u8cIZySEXq4wDZVx20rtHmlBV4qWQ2sww8vzei1Yo5k=",
+          "computed": "sha256-u8cIZySEXq4wDZVx20rtHmlBV4qWQ2sww8vzei1Yo5k="
+        },
+        "comparable": true
+      },
+      "newer": [
+        {
+          "path": "versions/1.0.1.json",
+          "result": "absent",
+          "hash": null,
+          "format": null,
+          "reason": "HTTP 404"
+        },
+        {
+          "path": "latest.json",
+          "result": "absent",
+          "hash": null,
+          "format": null,
+          "reason": "HTTP 404"
+        }
+      ],
+      "chain": [
+        {
+          "hash": "sha256:bc425d0867fc0225185af0826825b6b262544ac0637fee973b8b95e44a4937fb",
+          "format": "addon-declaration/0.2",
+          "issuedAt": "2026-11-28T09:36:04Z"
+        }
+      ],
+      "checked": [
+        "the served declaration is the one the listing names (its declaration hash equals the pointer hash)",
+        "the listing name and version equal the declaration's",
+        "the listing's remotes equal the declared remotes (https://modelmarket.dev/tools/mcp/weather)",
+        "name: namespace covered by an http key at modelmarket.dev",
+        "signature",
+        "time window",
+        "tool set digest (mcp-tool-set-digest/1): contract and extras"
+      ],
+      "notChecked": [
+        "chain link (this declaration names no previous declaration)"
+      ],
+      "notes": [],
+      "requests": [
+        {
+          "purpose": "registry listing",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fweather/versions/1.0.1",
+          "status": 200,
+          "error": null
+        },
+        {
+          "purpose": "declaration named by the listing",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/weather/by-hash/bc425d0867fc0225185af0826825b6b262544ac0637fee973b8b95e44a4937fb.json",
+          "status": 200,
+          "error": null
+        },
+        {
+          "purpose": "key lookup (http)",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://modelmarket.dev/.well-known/mcp-registry-auth",
+          "status": 200,
+          "error": null
+        },
+        {
+          "purpose": "newer declaration (versions/1.0.1.json)",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/weather/versions/1.0.1.json",
+          "status": 404,
+          "error": null
+        },
+        {
+          "purpose": "newer declaration (latest.json)",
+          "method": "GET",
+          "rpc": null,
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/weather/latest.json",
+          "status": 404,
+          "error": null
+        },
+        {
+          "purpose": "mcp tools/list",
+          "method": "POST",
+          "rpc": "tools/list",
+          "url": "https://modelmarket.dev/tools/mcp/weather",
           "status": 200,
           "error": null
         }
