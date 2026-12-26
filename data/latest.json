@@ -1,13 +1,13 @@
 {
   "schema": "declaredlist/scan-1",
-  "scanStartedAt": "2026-12-25T13:37:13.796Z",
-  "scanFinishedAt": "2026-12-25T13:38:19.490Z",
-  "durationSeconds": 66,
+  "scanStartedAt": "2026-12-26T12:54:09.149Z",
+  "scanFinishedAt": "2026-12-26T12:55:50.608Z",
+  "durationSeconds": 101,
   "resumed": 0,
   "registry": "https://registry.modelcontextprotocol.io",
   "coverage": {
     "mode": "updated_since",
-    "since": "2026-12-24T11:43:57.315Z",
+    "since": "2026-12-25T11:37:13.796Z",
     "lastFullPass": {
       "startedAt": "2026-12-20T12:03:11.335Z",
       "finishedAt": "2026-12-20T12:20:23.241Z",
@@ -28,16 +28,17 @@
     "command": "check-listing --fetch-tools"
   },
   "counts": {
-    "listingsScanned": 3179,
-    "pages": 32,
+    "listingsScanned": 3043,
+    "pages": 31,
     "rowsWithoutName": 0,
-    "withPublisherMetadata": 183,
+    "withPublisherMetadata": 98,
     "pointersInListRead": 0,
     "checked": 24,
     "listed": 24,
     "withdrawn": 0,
     "byState": {
-      "verified": 23,
+      "declaration_unreachable": 9,
+      "verified": 14,
       "tools_hash_mismatch": 1
     }
   },
@@ -52,106 +53,44 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fa2a-agent2agent-mcp-symbiotic-bridge-macaroons-capability-attenuation-tool-poisoning-rug-pull-schema-drift-merkle-dag-provenance-confused-deputy-swarm-security/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:37:44.917Z",
-      "durationMs": 2291,
-      "attempts": 1,
-      "state": "verified",
-      "exitCode": 0,
-      "reasons": [],
+      "checkedAt": "2026-12-26T12:54:45.412Z",
+      "durationMs": 316,
+      "attempts": 2,
+      "state": "declaration_unreachable",
+      "exitCode": 16,
+      "reasons": [
+        "the pointer URL answered HTTP 404"
+      ],
       "pointer": {
         "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/a2a-agent2agent-mcp-symbiotic-bridge-macaroons-capability-attenuation-tool-poisoning-rug-pull-schema-drift-merkle-dag-provenance-confused-deputy-swarm-security/by-hash/afb9709df3d317bd722d61cfc3546a27959f9a703c07c1a671b0467f...",
         "hash": "sha256:afb9709df3d317bd722d61cfc3546a27959f9a703c07c1a671b0467f29c74753"
       },
-      "declarationNamed": {
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/a2a-agent2agent-mcp-symbiotic-bridge-macaroons-capability-attenuation-tool-poisoning-rug-pull-schema-drift-merkle-dag-provenance-confused-deputy-swarm-security/by-hash/afb9709df3d317bd722d61cfc3546a27959f9a703c07c1a671b0467f...",
-        "hash": "sha256:afb9709df3d317bd722d61cfc3546a27959f9a703c07c1a671b0467f29c74753",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "inForce": {
-        "source": "pointer",
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/a2a-agent2agent-mcp-symbiotic-bridge-macaroons-capability-attenuation-tool-poisoning-rug-pull-schema-drift-merkle-dag-provenance-confused-deputy-swarm-security/by-hash/afb9709df3d317bd722d61cfc3546a27959f9a703c07c1a671b0467f...",
-        "hash": "sha256:afb9709df3d317bd722d61cfc3546a27959f9a703c07c1a671b0467f29c74753",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "declaration": {
-        "of": "in_force",
-        "issuedAt": "2026-12-02T13:25:00Z",
-        "expiresAt": "2027-05-31T13:25:00Z",
-        "keyMethod": "http",
-        "keyDomain": "homouniversalis.ai",
-        "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-        "alg": "ed25519",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://homouniversalis.ai/mcp/diamond?pillar=a2a-mcp-symbiotic-bridge"
-          }
-        ],
-        "previous": "sha256:42be11732acae9fc6fbd61c0b6c648058713ca6b172b5273633d4718294e1ee8"
-      },
-      "keySource": "http: https://homouniversalis.ai/.well-known/mcp-registry-auth",
-      "keyRecord": "MCPv1 record, registry login key",
-      "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-      "alg": "ed25519",
+      "declarationNamed": null,
+      "inForce": null,
+      "declaration": null,
+      "keySource": null,
+      "keyRecord": null,
+      "keyId": null,
+      "alg": null,
       "tools": {
-        "check": "run",
-        "result": "match",
-        "source": "remote",
-        "remote": "https://homouniversalis.ai/mcp/diamond?pillar=a2a-mcp-symbiotic-bridge",
-        "protocolVersion": "2026-07-28",
-        "era": "modern",
-        "pages": 1,
-        "reason": null
+        "check": "not_run",
+        "result": null,
+        "source": null,
+        "remote": null,
+        "protocolVersion": null,
+        "era": null,
+        "pages": null,
+        "reason": "the check stopped at declaration_unreachable, before the tool check"
       },
-      "toolSetDigest": {
-        "contract": {
-          "result": "match",
-          "declared": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA=",
-          "computed": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA="
-        },
-        "extras": {
-          "result": "match",
-          "declared": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A=",
-          "computed": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A="
-        },
-        "comparable": true
-      },
-      "newer": [
-        {
-          "path": "versions/1.14.1.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:afb9709df3d317bd722d61cfc3546a27959f9a703c07c1a671b0467f29c74753",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        },
-        {
-          "path": "latest.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:afb9709df3d317bd722d61cfc3546a27959f9a703c07c1a671b0467f29c74753",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        }
-      ],
-      "chain": [
-        {
-          "hash": "sha256:afb9709df3d317bd722d61cfc3546a27959f9a703c07c1a671b0467f29c74753",
-          "format": "addon-declaration/0.2",
-          "issuedAt": "2026-12-02T13:25:00Z"
-        }
-      ],
-      "checked": [
-        "the served declaration is the one the listing names (its declaration hash equals the pointer hash)",
-        "the listing name and version equal the declaration's",
-        "the listing's remotes equal the declared remotes (https://homouniversalis.ai/mcp/diamond?pillar=a2a-mcp-symbiotic-bridge)",
-        "name: namespace covered by an http key at homouniversalis.ai",
-        "signature",
-        "time window",
-        "tool set digest (mcp-tool-set-digest/1): contract and extras"
-      ],
+      "toolSetDigest": null,
+      "newer": [],
+      "chain": [],
+      "checked": [],
       "notChecked": [
-        "chain link (previous declaration not given)"
+        "name, version and remotes against the listing (the check stopped at declaration_unreachable)",
+        "key lookup, signature and time window of the declaration the listing names (the check stopped at declaration_unreachable)",
+        "newer declarations for this version (versions/1.14.1.json and latest.json were not read) (the check stopped at declaration_unreachable)",
+        "tools (the check stopped at declaration_unreachable, before the tool check)"
       ],
       "notes": [],
       "requests": [
@@ -168,39 +107,7 @@
           "method": "GET",
           "rpc": null,
           "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/a2a-agent2agent-mcp-symbiotic-bridge-macaroons-capability-attenuation-tool-poisoning-rug-pull-schema-drift-merkle-dag-provenance-confused-deputy-swarm-security/by-hash/afb9709df3d317bd722d61cfc3546a27959f9a703c07c1a671b0467f29c74753.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "key lookup (http)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/mcp-registry-auth",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (versions/1.14.1.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/a2a-agent2agent-mcp-symbiotic-bridge-macaroons-capability-attenuation-tool-poisoning-rug-pull-schema-drift-merkle-dag-provenance-confused-deputy-swarm-security/versions/1.14.1.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (latest.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/a2a-agent2agent-mcp-symbiotic-bridge-macaroons-capability-attenuation-tool-poisoning-rug-pull-schema-drift-merkle-dag-provenance-confused-deputy-swarm-security/latest.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "mcp tools/list",
-          "method": "POST",
-          "rpc": "tools/list",
-          "url": "https://homouniversalis.ai/mcp/diamond?pillar=a2a-mcp-symbiotic-bridge",
-          "status": 200,
+          "status": 404,
           "error": null
         }
       ]
@@ -215,106 +122,44 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Facademic-scholar-bibliography-gbt-7714-orcid-doi-issn-isbn-retraction-meta-analysis-literature-review-knowledge-graph-mind-map-research-integrity-credit-cangzhou-pacioli/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:37:47.210Z",
-      "durationMs": 1276,
-      "attempts": 1,
-      "state": "verified",
-      "exitCode": 0,
-      "reasons": [],
+      "checkedAt": "2026-12-26T12:54:51.583Z",
+      "durationMs": 254,
+      "attempts": 2,
+      "state": "declaration_unreachable",
+      "exitCode": 16,
+      "reasons": [
+        "the pointer URL answered HTTP 404"
+      ],
       "pointer": {
         "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/academic-scholar-bibliography-gbt-7714-orcid-doi-issn-isbn-retraction-meta-analysis-literature-review-knowledge-graph-mind-map-research-integrity-credit-cangzhou-pacioli/by-hash/51adde78faef11459ebac8ba3b9b1fcc65fac1543dffa2...",
         "hash": "sha256:51adde78faef11459ebac8ba3b9b1fcc65fac1543dffa2b006977811b7ba4a9d"
       },
-      "declarationNamed": {
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/academic-scholar-bibliography-gbt-7714-orcid-doi-issn-isbn-retraction-meta-analysis-literature-review-knowledge-graph-mind-map-research-integrity-credit-cangzhou-pacioli/by-hash/51adde78faef11459ebac8ba3b9b1fcc65fac1543dffa2...",
-        "hash": "sha256:51adde78faef11459ebac8ba3b9b1fcc65fac1543dffa2b006977811b7ba4a9d",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "inForce": {
-        "source": "pointer",
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/academic-scholar-bibliography-gbt-7714-orcid-doi-issn-isbn-retraction-meta-analysis-literature-review-knowledge-graph-mind-map-research-integrity-credit-cangzhou-pacioli/by-hash/51adde78faef11459ebac8ba3b9b1fcc65fac1543dffa2...",
-        "hash": "sha256:51adde78faef11459ebac8ba3b9b1fcc65fac1543dffa2b006977811b7ba4a9d",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "declaration": {
-        "of": "in_force",
-        "issuedAt": "2026-12-02T13:25:00Z",
-        "expiresAt": "2027-05-31T13:25:00Z",
-        "keyMethod": "http",
-        "keyDomain": "homouniversalis.ai",
-        "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-        "alg": "ed25519",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://homouniversalis.ai/mcp/diamond"
-          }
-        ],
-        "previous": "sha256:9e94fcc3a0b966719a85b90a18a7f36d41b5abb73293492c3e931326829b4fa4"
-      },
-      "keySource": "http: https://homouniversalis.ai/.well-known/mcp-registry-auth",
-      "keyRecord": "MCPv1 record, registry login key",
-      "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-      "alg": "ed25519",
+      "declarationNamed": null,
+      "inForce": null,
+      "declaration": null,
+      "keySource": null,
+      "keyRecord": null,
+      "keyId": null,
+      "alg": null,
       "tools": {
-        "check": "run",
-        "result": "match",
-        "source": "remote",
-        "remote": "https://homouniversalis.ai/mcp/diamond",
-        "protocolVersion": "2026-07-28",
-        "era": "modern",
-        "pages": 1,
-        "reason": null
+        "check": "not_run",
+        "result": null,
+        "source": null,
+        "remote": null,
+        "protocolVersion": null,
+        "era": null,
+        "pages": null,
+        "reason": "the check stopped at declaration_unreachable, before the tool check"
       },
-      "toolSetDigest": {
-        "contract": {
-          "result": "match",
-          "declared": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA=",
-          "computed": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA="
-        },
-        "extras": {
-          "result": "match",
-          "declared": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A=",
-          "computed": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A="
-        },
-        "comparable": true
-      },
-      "newer": [
-        {
-          "path": "versions/1.14.1.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:51adde78faef11459ebac8ba3b9b1fcc65fac1543dffa2b006977811b7ba4a9d",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        },
-        {
-          "path": "latest.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:51adde78faef11459ebac8ba3b9b1fcc65fac1543dffa2b006977811b7ba4a9d",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        }
-      ],
-      "chain": [
-        {
-          "hash": "sha256:51adde78faef11459ebac8ba3b9b1fcc65fac1543dffa2b006977811b7ba4a9d",
-          "format": "addon-declaration/0.2",
-          "issuedAt": "2026-12-02T13:25:00Z"
-        }
-      ],
-      "checked": [
-        "the served declaration is the one the listing names (its declaration hash equals the pointer hash)",
-        "the listing name and version equal the declaration's",
-        "the listing's remotes equal the declared remotes (https://homouniversalis.ai/mcp/diamond)",
-        "name: namespace covered by an http key at homouniversalis.ai",
-        "signature",
-        "time window",
-        "tool set digest (mcp-tool-set-digest/1): contract and extras"
-      ],
+      "toolSetDigest": null,
+      "newer": [],
+      "chain": [],
+      "checked": [],
       "notChecked": [
-        "chain link (previous declaration not given)"
+        "name, version and remotes against the listing (the check stopped at declaration_unreachable)",
+        "key lookup, signature and time window of the declaration the listing names (the check stopped at declaration_unreachable)",
+        "newer declarations for this version (versions/1.14.1.json and latest.json were not read) (the check stopped at declaration_unreachable)",
+        "tools (the check stopped at declaration_unreachable, before the tool check)"
       ],
       "notes": [],
       "requests": [
@@ -331,39 +176,7 @@
           "method": "GET",
           "rpc": null,
           "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/academic-scholar-bibliography-gbt-7714-orcid-doi-issn-isbn-retraction-meta-analysis-literature-review-knowledge-graph-mind-map-research-integrity-credit-cangzhou-pacioli/by-hash/51adde78faef11459ebac8ba3b9b1fcc65fac1543dffa2b006977811b7ba4a9d.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "key lookup (http)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/mcp-registry-auth",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (versions/1.14.1.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/academic-scholar-bibliography-gbt-7714-orcid-doi-issn-isbn-retraction-meta-analysis-literature-review-knowledge-graph-mind-map-research-integrity-credit-cangzhou-pacioli/versions/1.14.1.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (latest.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/academic-scholar-bibliography-gbt-7714-orcid-doi-issn-isbn-retraction-meta-analysis-literature-review-knowledge-graph-mind-map-research-integrity-credit-cangzhou-pacioli/latest.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "mcp tools/list",
-          "method": "POST",
-          "rpc": "tools/list",
-          "url": "https://homouniversalis.ai/mcp/diamond",
-          "status": 200,
+          "status": 404,
           "error": null
         }
       ]
@@ -378,106 +191,44 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Falgorithmic-fairness-disparate-impact-bias-audit-nyc-local-law-144-counterfactual-recourse-iso-42001-nist-ai-rmf-california-ab-2013-sparse-merkle-revocation-ai-governance/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:37:48.488Z",
-      "durationMs": 1536,
-      "attempts": 1,
-      "state": "verified",
-      "exitCode": 0,
-      "reasons": [],
+      "checkedAt": "2026-12-26T12:54:57.757Z",
+      "durationMs": 252,
+      "attempts": 2,
+      "state": "declaration_unreachable",
+      "exitCode": 16,
+      "reasons": [
+        "the pointer URL answered HTTP 404"
+      ],
       "pointer": {
         "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/algorithmic-fairness-disparate-impact-bias-audit-nyc-local-law-144-counterfactual-recourse-iso-42001-nist-ai-rmf-california-ab-2013-sparse-merkle-revocation-ai-governance/by-hash/998b33e20148caa007bd37790eeae8bb48b1cbe86c19b...",
         "hash": "sha256:998b33e20148caa007bd37790eeae8bb48b1cbe86c19b9ac88dad0afa3968f42"
       },
-      "declarationNamed": {
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/algorithmic-fairness-disparate-impact-bias-audit-nyc-local-law-144-counterfactual-recourse-iso-42001-nist-ai-rmf-california-ab-2013-sparse-merkle-revocation-ai-governance/by-hash/998b33e20148caa007bd37790eeae8bb48b1cbe86c19b...",
-        "hash": "sha256:998b33e20148caa007bd37790eeae8bb48b1cbe86c19b9ac88dad0afa3968f42",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "inForce": {
-        "source": "pointer",
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/algorithmic-fairness-disparate-impact-bias-audit-nyc-local-law-144-counterfactual-recourse-iso-42001-nist-ai-rmf-california-ab-2013-sparse-merkle-revocation-ai-governance/by-hash/998b33e20148caa007bd37790eeae8bb48b1cbe86c19b...",
-        "hash": "sha256:998b33e20148caa007bd37790eeae8bb48b1cbe86c19b9ac88dad0afa3968f42",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "declaration": {
-        "of": "in_force",
-        "issuedAt": "2026-12-02T13:25:00Z",
-        "expiresAt": "2027-05-31T13:25:00Z",
-        "keyMethod": "http",
-        "keyDomain": "homouniversalis.ai",
-        "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-        "alg": "ed25519",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://homouniversalis.ai/mcp/diamond?pillar=universal-justice"
-          }
-        ],
-        "previous": "sha256:87b8adb47d5b6261214cd5c4b9a460859fd4cc07009c008ac1788a8caaa2551f"
-      },
-      "keySource": "http: https://homouniversalis.ai/.well-known/mcp-registry-auth",
-      "keyRecord": "MCPv1 record, registry login key",
-      "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-      "alg": "ed25519",
+      "declarationNamed": null,
+      "inForce": null,
+      "declaration": null,
+      "keySource": null,
+      "keyRecord": null,
+      "keyId": null,
+      "alg": null,
       "tools": {
-        "check": "run",
-        "result": "match",
-        "source": "remote",
-        "remote": "https://homouniversalis.ai/mcp/diamond?pillar=universal-justice",
-        "protocolVersion": "2026-07-28",
-        "era": "modern",
-        "pages": 1,
-        "reason": null
+        "check": "not_run",
+        "result": null,
+        "source": null,
+        "remote": null,
+        "protocolVersion": null,
+        "era": null,
+        "pages": null,
+        "reason": "the check stopped at declaration_unreachable, before the tool check"
       },
-      "toolSetDigest": {
-        "contract": {
-          "result": "match",
-          "declared": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA=",
-          "computed": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA="
-        },
-        "extras": {
-          "result": "match",
-          "declared": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A=",
-          "computed": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A="
-        },
-        "comparable": true
-      },
-      "newer": [
-        {
-          "path": "versions/1.14.1.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:998b33e20148caa007bd37790eeae8bb48b1cbe86c19b9ac88dad0afa3968f42",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        },
-        {
-          "path": "latest.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:998b33e20148caa007bd37790eeae8bb48b1cbe86c19b9ac88dad0afa3968f42",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        }
-      ],
-      "chain": [
-        {
-          "hash": "sha256:998b33e20148caa007bd37790eeae8bb48b1cbe86c19b9ac88dad0afa3968f42",
-          "format": "addon-declaration/0.2",
-          "issuedAt": "2026-12-02T13:25:00Z"
-        }
-      ],
-      "checked": [
-        "the served declaration is the one the listing names (its declaration hash equals the pointer hash)",
-        "the listing name and version equal the declaration's",
-        "the listing's remotes equal the declared remotes (https://homouniversalis.ai/mcp/diamond?pillar=universal-justice)",
-        "name: namespace covered by an http key at homouniversalis.ai",
-        "signature",
-        "time window",
-        "tool set digest (mcp-tool-set-digest/1): contract and extras"
-      ],
+      "toolSetDigest": null,
+      "newer": [],
+      "chain": [],
+      "checked": [],
       "notChecked": [
-        "chain link (previous declaration not given)"
+        "name, version and remotes against the listing (the check stopped at declaration_unreachable)",
+        "key lookup, signature and time window of the declaration the listing names (the check stopped at declaration_unreachable)",
+        "newer declarations for this version (versions/1.14.1.json and latest.json were not read) (the check stopped at declaration_unreachable)",
+        "tools (the check stopped at declaration_unreachable, before the tool check)"
       ],
       "notes": [],
       "requests": [
@@ -494,39 +245,7 @@
           "method": "GET",
           "rpc": null,
           "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/algorithmic-fairness-disparate-impact-bias-audit-nyc-local-law-144-counterfactual-recourse-iso-42001-nist-ai-rmf-california-ab-2013-sparse-merkle-revocation-ai-governance/by-hash/998b33e20148caa007bd37790eeae8bb48b1cbe86c19b9ac88dad0afa3968f42.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "key lookup (http)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/mcp-registry-auth",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (versions/1.14.1.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/algorithmic-fairness-disparate-impact-bias-audit-nyc-local-law-144-counterfactual-recourse-iso-42001-nist-ai-rmf-california-ab-2013-sparse-merkle-revocation-ai-governance/versions/1.14.1.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (latest.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/algorithmic-fairness-disparate-impact-bias-audit-nyc-local-law-144-counterfactual-recourse-iso-42001-nist-ai-rmf-california-ab-2013-sparse-merkle-revocation-ai-governance/latest.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "mcp tools/list",
-          "method": "POST",
-          "rpc": "tools/list",
-          "url": "https://homouniversalis.ai/mcp/diamond?pillar=universal-justice",
-          "status": 200,
+          "status": 404,
           "error": null
         }
       ]
@@ -541,8 +260,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fastrologia-horoscopo-carta-natal-sinastria-oraculo-efemerides-constelaciones-familiares-tarot-bazi-maya-ching-cabala-diseno-humano-arquetipos-espiritual-alma-destino-ancestors/versions/1.5.3",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:37:50.026Z",
-      "durationMs": 1106,
+      "checkedAt": "2026-12-26T12:54:58.010Z",
+      "durationMs": 1511,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -704,8 +423,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fastrology-swiss-ephemeris-natal-chart-synastry-horoscope-zodiac-draconic-astronomy-cosmos-cosmic-soul-spiritual-esoteric-destiny-numerology-meditation/versions/1.5.3",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:37:51.133Z",
-      "durationMs": 1074,
+      "checkedAt": "2026-12-26T12:54:59.523Z",
+      "durationMs": 955,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -867,8 +586,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fbazi-ba-zi-tarot-vedic-jyotish-nakshatra-mayan-iching-i-ching-human-design-humandesign-kabbalah-alchemy-karmic-compatibility-family-constellation/versions/1.5.3",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:37:52.208Z",
-      "durationMs": 1106,
+      "checkedAt": "2026-12-26T12:55:00.479Z",
+      "durationMs": 1018,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -1030,106 +749,44 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fcryptography-merkle-tree-rfc6962-jws-ed25519-es256-zero-knowledge-python-ast-code-audit-formal-verification-mutation-testing-reed-muller-multi-agent-deep-think-crucible-barycenter/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:37:53.315Z",
-      "durationMs": 1310,
-      "attempts": 1,
-      "state": "verified",
-      "exitCode": 0,
-      "reasons": [],
+      "checkedAt": "2026-12-26T12:55:06.944Z",
+      "durationMs": 316,
+      "attempts": 2,
+      "state": "declaration_unreachable",
+      "exitCode": 16,
+      "reasons": [
+        "the pointer URL answered HTTP 404"
+      ],
       "pointer": {
         "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/cryptography-merkle-tree-rfc6962-jws-ed25519-es256-zero-knowledge-python-ast-code-audit-formal-verification-mutation-testing-reed-muller-multi-agent-deep-think-crucible-barycenter/by-hash/b46bbfc9a8aebaf2dd15011ba31ccb3cdf52...",
         "hash": "sha256:b46bbfc9a8aebaf2dd15011ba31ccb3cdf52a4830a63f87bfcf1823a50394672"
       },
-      "declarationNamed": {
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/cryptography-merkle-tree-rfc6962-jws-ed25519-es256-zero-knowledge-python-ast-code-audit-formal-verification-mutation-testing-reed-muller-multi-agent-deep-think-crucible-barycenter/by-hash/b46bbfc9a8aebaf2dd15011ba31ccb3cdf52...",
-        "hash": "sha256:b46bbfc9a8aebaf2dd15011ba31ccb3cdf52a4830a63f87bfcf1823a50394672",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "inForce": {
-        "source": "pointer",
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/cryptography-merkle-tree-rfc6962-jws-ed25519-es256-zero-knowledge-python-ast-code-audit-formal-verification-mutation-testing-reed-muller-multi-agent-deep-think-crucible-barycenter/by-hash/b46bbfc9a8aebaf2dd15011ba31ccb3cdf52...",
-        "hash": "sha256:b46bbfc9a8aebaf2dd15011ba31ccb3cdf52a4830a63f87bfcf1823a50394672",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "declaration": {
-        "of": "in_force",
-        "issuedAt": "2026-12-02T13:25:00Z",
-        "expiresAt": "2027-05-31T13:25:00Z",
-        "keyMethod": "http",
-        "keyDomain": "homouniversalis.ai",
-        "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-        "alg": "ed25519",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://homouniversalis.ai/mcp/diamond?pillar=cryptography-ast"
-          }
-        ],
-        "previous": "sha256:c27f828a0aabf1be7221bb2eacf3cb85796b032a61d77427f136aba530c50db1"
-      },
-      "keySource": "http: https://homouniversalis.ai/.well-known/mcp-registry-auth",
-      "keyRecord": "MCPv1 record, registry login key",
-      "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-      "alg": "ed25519",
+      "declarationNamed": null,
+      "inForce": null,
+      "declaration": null,
+      "keySource": null,
+      "keyRecord": null,
+      "keyId": null,
+      "alg": null,
       "tools": {
-        "check": "run",
-        "result": "match",
-        "source": "remote",
-        "remote": "https://homouniversalis.ai/mcp/diamond?pillar=cryptography-ast",
-        "protocolVersion": "2026-07-28",
-        "era": "modern",
-        "pages": 1,
-        "reason": null
+        "check": "not_run",
+        "result": null,
+        "source": null,
+        "remote": null,
+        "protocolVersion": null,
+        "era": null,
+        "pages": null,
+        "reason": "the check stopped at declaration_unreachable, before the tool check"
       },
-      "toolSetDigest": {
-        "contract": {
-          "result": "match",
-          "declared": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA=",
-          "computed": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA="
-        },
-        "extras": {
-          "result": "match",
-          "declared": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A=",
-          "computed": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A="
-        },
-        "comparable": true
-      },
-      "newer": [
-        {
-          "path": "versions/1.14.1.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:b46bbfc9a8aebaf2dd15011ba31ccb3cdf52a4830a63f87bfcf1823a50394672",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        },
-        {
-          "path": "latest.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:b46bbfc9a8aebaf2dd15011ba31ccb3cdf52a4830a63f87bfcf1823a50394672",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        }
-      ],
-      "chain": [
-        {
-          "hash": "sha256:b46bbfc9a8aebaf2dd15011ba31ccb3cdf52a4830a63f87bfcf1823a50394672",
-          "format": "addon-declaration/0.2",
-          "issuedAt": "2026-12-02T13:25:00Z"
-        }
-      ],
-      "checked": [
-        "the served declaration is the one the listing names (its declaration hash equals the pointer hash)",
-        "the listing name and version equal the declaration's",
-        "the listing's remotes equal the declared remotes (https://homouniversalis.ai/mcp/diamond?pillar=cryptography-ast)",
-        "name: namespace covered by an http key at homouniversalis.ai",
-        "signature",
-        "time window",
-        "tool set digest (mcp-tool-set-digest/1): contract and extras"
-      ],
+      "toolSetDigest": null,
+      "newer": [],
+      "chain": [],
+      "checked": [],
       "notChecked": [
-        "chain link (previous declaration not given)"
+        "name, version and remotes against the listing (the check stopped at declaration_unreachable)",
+        "key lookup, signature and time window of the declaration the listing names (the check stopped at declaration_unreachable)",
+        "newer declarations for this version (versions/1.14.1.json and latest.json were not read) (the check stopped at declaration_unreachable)",
+        "tools (the check stopped at declaration_unreachable, before the tool check)"
       ],
       "notes": [],
       "requests": [
@@ -1146,39 +803,7 @@
           "method": "GET",
           "rpc": null,
           "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/cryptography-merkle-tree-rfc6962-jws-ed25519-es256-zero-knowledge-python-ast-code-audit-formal-verification-mutation-testing-reed-muller-multi-agent-deep-think-crucible-barycenter/by-hash/b46bbfc9a8aebaf2dd15011ba31ccb3cdf52a4830a63f87bfcf1823a50394672.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "key lookup (http)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/mcp-registry-auth",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (versions/1.14.1.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/cryptography-merkle-tree-rfc6962-jws-ed25519-es256-zero-knowledge-python-ast-code-audit-formal-verification-mutation-testing-reed-muller-multi-agent-deep-think-crucible-barycenter/versions/1.14.1.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (latest.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/cryptography-merkle-tree-rfc6962-jws-ed25519-es256-zero-knowledge-python-ast-code-audit-formal-verification-mutation-testing-reed-muller-multi-agent-deep-think-crucible-barycenter/latest.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "mcp tools/list",
-          "method": "POST",
-          "rpc": "tools/list",
-          "url": "https://homouniversalis.ai/mcp/diamond?pillar=cryptography-ast",
-          "status": 200,
+          "status": 404,
           "error": null
         }
       ]
@@ -1193,106 +818,44 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fdiamond-verifier/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:37:54.627Z",
-      "durationMs": 1306,
-      "attempts": 1,
-      "state": "verified",
-      "exitCode": 0,
-      "reasons": [],
+      "checkedAt": "2026-12-26T12:55:13.117Z",
+      "durationMs": 264,
+      "attempts": 2,
+      "state": "declaration_unreachable",
+      "exitCode": 16,
+      "reasons": [
+        "the pointer URL answered HTTP 404"
+      ],
       "pointer": {
         "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/diamond-verifier/by-hash/25aae22c6913d8417f894d93ee166bf74d80128b36077aa92090ad746298537b.json",
         "hash": "sha256:25aae22c6913d8417f894d93ee166bf74d80128b36077aa92090ad746298537b"
       },
-      "declarationNamed": {
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/diamond-verifier/by-hash/25aae22c6913d8417f894d93ee166bf74d80128b36077aa92090ad746298537b.json",
-        "hash": "sha256:25aae22c6913d8417f894d93ee166bf74d80128b36077aa92090ad746298537b",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "inForce": {
-        "source": "pointer",
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/diamond-verifier/by-hash/25aae22c6913d8417f894d93ee166bf74d80128b36077aa92090ad746298537b.json",
-        "hash": "sha256:25aae22c6913d8417f894d93ee166bf74d80128b36077aa92090ad746298537b",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "declaration": {
-        "of": "in_force",
-        "issuedAt": "2026-12-02T13:25:00Z",
-        "expiresAt": "2027-05-31T13:25:00Z",
-        "keyMethod": "http",
-        "keyDomain": "homouniversalis.ai",
-        "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-        "alg": "ed25519",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://homouniversalis.ai/mcp/diamond"
-          }
-        ],
-        "previous": "sha256:a6de2ebeeaff2c13a68e2cd42330afbeafeee402b31b208df819424d3dee2e7f"
-      },
-      "keySource": "http: https://homouniversalis.ai/.well-known/mcp-registry-auth",
-      "keyRecord": "MCPv1 record, registry login key",
-      "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-      "alg": "ed25519",
+      "declarationNamed": null,
+      "inForce": null,
+      "declaration": null,
+      "keySource": null,
+      "keyRecord": null,
+      "keyId": null,
+      "alg": null,
       "tools": {
-        "check": "run",
-        "result": "match",
-        "source": "remote",
-        "remote": "https://homouniversalis.ai/mcp/diamond",
-        "protocolVersion": "2026-07-28",
-        "era": "modern",
-        "pages": 1,
-        "reason": null
+        "check": "not_run",
+        "result": null,
+        "source": null,
+        "remote": null,
+        "protocolVersion": null,
+        "era": null,
+        "pages": null,
+        "reason": "the check stopped at declaration_unreachable, before the tool check"
       },
-      "toolSetDigest": {
-        "contract": {
-          "result": "match",
-          "declared": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA=",
-          "computed": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA="
-        },
-        "extras": {
-          "result": "match",
-          "declared": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A=",
-          "computed": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A="
-        },
-        "comparable": true
-      },
-      "newer": [
-        {
-          "path": "versions/1.14.1.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:25aae22c6913d8417f894d93ee166bf74d80128b36077aa92090ad746298537b",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        },
-        {
-          "path": "latest.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:25aae22c6913d8417f894d93ee166bf74d80128b36077aa92090ad746298537b",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        }
-      ],
-      "chain": [
-        {
-          "hash": "sha256:25aae22c6913d8417f894d93ee166bf74d80128b36077aa92090ad746298537b",
-          "format": "addon-declaration/0.2",
-          "issuedAt": "2026-12-02T13:25:00Z"
-        }
-      ],
-      "checked": [
-        "the served declaration is the one the listing names (its declaration hash equals the pointer hash)",
-        "the listing name and version equal the declaration's",
-        "the listing's remotes equal the declared remotes (https://homouniversalis.ai/mcp/diamond)",
-        "name: namespace covered by an http key at homouniversalis.ai",
-        "signature",
-        "time window",
-        "tool set digest (mcp-tool-set-digest/1): contract and extras"
-      ],
+      "toolSetDigest": null,
+      "newer": [],
+      "chain": [],
+      "checked": [],
       "notChecked": [
-        "chain link (previous declaration not given)"
+        "name, version and remotes against the listing (the check stopped at declaration_unreachable)",
+        "key lookup, signature and time window of the declaration the listing names (the check stopped at declaration_unreachable)",
+        "newer declarations for this version (versions/1.14.1.json and latest.json were not read) (the check stopped at declaration_unreachable)",
+        "tools (the check stopped at declaration_unreachable, before the tool check)"
       ],
       "notes": [],
       "requests": [
@@ -1309,39 +872,7 @@
           "method": "GET",
           "rpc": null,
           "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/diamond-verifier/by-hash/25aae22c6913d8417f894d93ee166bf74d80128b36077aa92090ad746298537b.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "key lookup (http)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/mcp-registry-auth",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (versions/1.14.1.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/diamond-verifier/versions/1.14.1.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (latest.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/diamond-verifier/latest.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "mcp tools/list",
-          "method": "POST",
-          "rpc": "tools/list",
-          "url": "https://homouniversalis.ai/mcp/diamond",
-          "status": 200,
+          "status": 404,
           "error": null
         }
       ]
@@ -1356,106 +887,44 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fdouble-entry-accounting-financial-audit-reconciliation-xbrl-dora-compliance-sox-404-rag-citation-verification-hallucination-spreadsheet-gb-45438-tc260-pipl-veritas/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:37:55.936Z",
-      "durationMs": 1285,
-      "attempts": 1,
-      "state": "verified",
-      "exitCode": 0,
-      "reasons": [],
+      "checkedAt": "2026-12-26T12:55:19.287Z",
+      "durationMs": 307,
+      "attempts": 2,
+      "state": "declaration_unreachable",
+      "exitCode": 16,
+      "reasons": [
+        "the pointer URL answered HTTP 404"
+      ],
       "pointer": {
         "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/double-entry-accounting-financial-audit-reconciliation-xbrl-dora-compliance-sox-404-rag-citation-verification-hallucination-spreadsheet-gb-45438-tc260-pipl-veritas/by-hash/f06a44e4312535fc782b999488aba29d11644304952c56aca04f...",
         "hash": "sha256:f06a44e4312535fc782b999488aba29d11644304952c56aca04f37ad1b2e6989"
       },
-      "declarationNamed": {
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/double-entry-accounting-financial-audit-reconciliation-xbrl-dora-compliance-sox-404-rag-citation-verification-hallucination-spreadsheet-gb-45438-tc260-pipl-veritas/by-hash/f06a44e4312535fc782b999488aba29d11644304952c56aca04f...",
-        "hash": "sha256:f06a44e4312535fc782b999488aba29d11644304952c56aca04f37ad1b2e6989",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "inForce": {
-        "source": "pointer",
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/double-entry-accounting-financial-audit-reconciliation-xbrl-dora-compliance-sox-404-rag-citation-verification-hallucination-spreadsheet-gb-45438-tc260-pipl-veritas/by-hash/f06a44e4312535fc782b999488aba29d11644304952c56aca04f...",
-        "hash": "sha256:f06a44e4312535fc782b999488aba29d11644304952c56aca04f37ad1b2e6989",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "declaration": {
-        "of": "in_force",
-        "issuedAt": "2026-12-02T13:25:00Z",
-        "expiresAt": "2027-05-31T13:25:00Z",
-        "keyMethod": "http",
-        "keyDomain": "homouniversalis.ai",
-        "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-        "alg": "ed25519",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://homouniversalis.ai/mcp/diamond?pillar=pacioli-veritas"
-          }
-        ],
-        "previous": "sha256:03d8f94ef66b9aeef0837caf196008cccc55073a380c6d8cca0789277c809ed6"
-      },
-      "keySource": "http: https://homouniversalis.ai/.well-known/mcp-registry-auth",
-      "keyRecord": "MCPv1 record, registry login key",
-      "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-      "alg": "ed25519",
+      "declarationNamed": null,
+      "inForce": null,
+      "declaration": null,
+      "keySource": null,
+      "keyRecord": null,
+      "keyId": null,
+      "alg": null,
       "tools": {
-        "check": "run",
-        "result": "match",
-        "source": "remote",
-        "remote": "https://homouniversalis.ai/mcp/diamond?pillar=pacioli-veritas",
-        "protocolVersion": "2026-07-28",
-        "era": "modern",
-        "pages": 1,
-        "reason": null
+        "check": "not_run",
+        "result": null,
+        "source": null,
+        "remote": null,
+        "protocolVersion": null,
+        "era": null,
+        "pages": null,
+        "reason": "the check stopped at declaration_unreachable, before the tool check"
       },
-      "toolSetDigest": {
-        "contract": {
-          "result": "match",
-          "declared": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA=",
-          "computed": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA="
-        },
-        "extras": {
-          "result": "match",
-          "declared": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A=",
-          "computed": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A="
-        },
-        "comparable": true
-      },
-      "newer": [
-        {
-          "path": "versions/1.14.1.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:f06a44e4312535fc782b999488aba29d11644304952c56aca04f37ad1b2e6989",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        },
-        {
-          "path": "latest.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:f06a44e4312535fc782b999488aba29d11644304952c56aca04f37ad1b2e6989",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        }
-      ],
-      "chain": [
-        {
-          "hash": "sha256:f06a44e4312535fc782b999488aba29d11644304952c56aca04f37ad1b2e6989",
-          "format": "addon-declaration/0.2",
-          "issuedAt": "2026-12-02T13:25:00Z"
-        }
-      ],
-      "checked": [
-        "the served declaration is the one the listing names (its declaration hash equals the pointer hash)",
-        "the listing name and version equal the declaration's",
-        "the listing's remotes equal the declared remotes (https://homouniversalis.ai/mcp/diamond?pillar=pacioli-veritas)",
-        "name: namespace covered by an http key at homouniversalis.ai",
-        "signature",
-        "time window",
-        "tool set digest (mcp-tool-set-digest/1): contract and extras"
-      ],
+      "toolSetDigest": null,
+      "newer": [],
+      "chain": [],
+      "checked": [],
       "notChecked": [
-        "chain link (previous declaration not given)"
+        "name, version and remotes against the listing (the check stopped at declaration_unreachable)",
+        "key lookup, signature and time window of the declaration the listing names (the check stopped at declaration_unreachable)",
+        "newer declarations for this version (versions/1.14.1.json and latest.json were not read) (the check stopped at declaration_unreachable)",
+        "tools (the check stopped at declaration_unreachable, before the tool check)"
       ],
       "notes": [],
       "requests": [
@@ -1472,39 +941,7 @@
           "method": "GET",
           "rpc": null,
           "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/double-entry-accounting-financial-audit-reconciliation-xbrl-dora-compliance-sox-404-rag-citation-verification-hallucination-spreadsheet-gb-45438-tc260-pipl-veritas/by-hash/f06a44e4312535fc782b999488aba29d11644304952c56aca04f37ad1b2e6989.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "key lookup (http)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/mcp-registry-auth",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (versions/1.14.1.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/double-entry-accounting-financial-audit-reconciliation-xbrl-dora-compliance-sox-404-rag-citation-verification-hallucination-spreadsheet-gb-45438-tc260-pipl-veritas/versions/1.14.1.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (latest.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/double-entry-accounting-financial-audit-reconciliation-xbrl-dora-compliance-sox-404-rag-citation-verification-hallucination-spreadsheet-gb-45438-tc260-pipl-veritas/latest.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "mcp tools/list",
-          "method": "POST",
-          "rpc": "tools/list",
-          "url": "https://homouniversalis.ai/mcp/diamond?pillar=pacioli-veritas",
-          "status": 200,
+          "status": 404,
           "error": null
         }
       ]
@@ -1519,8 +956,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Ffour-pillars-tzolkin-dreamspell-hexagram-gene-keys-genekeys-sephiroth-tree-of-life-gematria-arcana-chakras-kundalini-ayurveda-elements-relationship-matchmaking-couple-lineage/versions/1.5.3",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:37:57.223Z",
-      "durationMs": 1079,
+      "checkedAt": "2026-12-26T12:55:19.595Z",
+      "durationMs": 1426,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -1682,106 +1119,44 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fgolay-code-error-correction-nist-sp-800-90a-hmac-drbg-csprng-deterministic-rng-ai-governance-eu-ai-act-iso-42001-nist-ai-rmf-gb-45438-tc260-w3c-vc-rational-arithmetic-crown/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:37:58.304Z",
-      "durationMs": 1323,
-      "attempts": 1,
-      "state": "verified",
-      "exitCode": 0,
-      "reasons": [],
+      "checkedAt": "2026-12-26T12:55:26.462Z",
+      "durationMs": 243,
+      "attempts": 2,
+      "state": "declaration_unreachable",
+      "exitCode": 16,
+      "reasons": [
+        "the pointer URL answered HTTP 404"
+      ],
       "pointer": {
         "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/golay-code-error-correction-nist-sp-800-90a-hmac-drbg-csprng-deterministic-rng-ai-governance-eu-ai-act-iso-42001-nist-ai-rmf-gb-45438-tc260-w3c-vc-rational-arithmetic-crown/by-hash/6907abbca2dad00042de29d09d2b6475a357d445210...",
         "hash": "sha256:6907abbca2dad00042de29d09d2b6475a357d4452103c1587bccb9d9a2bfa3c4"
       },
-      "declarationNamed": {
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/golay-code-error-correction-nist-sp-800-90a-hmac-drbg-csprng-deterministic-rng-ai-governance-eu-ai-act-iso-42001-nist-ai-rmf-gb-45438-tc260-w3c-vc-rational-arithmetic-crown/by-hash/6907abbca2dad00042de29d09d2b6475a357d445210...",
-        "hash": "sha256:6907abbca2dad00042de29d09d2b6475a357d4452103c1587bccb9d9a2bfa3c4",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "inForce": {
-        "source": "pointer",
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/golay-code-error-correction-nist-sp-800-90a-hmac-drbg-csprng-deterministic-rng-ai-governance-eu-ai-act-iso-42001-nist-ai-rmf-gb-45438-tc260-w3c-vc-rational-arithmetic-crown/by-hash/6907abbca2dad00042de29d09d2b6475a357d445210...",
-        "hash": "sha256:6907abbca2dad00042de29d09d2b6475a357d4452103c1587bccb9d9a2bfa3c4",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "declaration": {
-        "of": "in_force",
-        "issuedAt": "2026-12-02T13:25:00Z",
-        "expiresAt": "2027-05-31T13:25:00Z",
-        "keyMethod": "http",
-        "keyDomain": "homouniversalis.ai",
-        "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-        "alg": "ed25519",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://homouniversalis.ai/mcp/diamond?pillar=sacred-equation-crown"
-          }
-        ],
-        "previous": "sha256:3bbb292230222f67fe6bb8ce355358f7ed878b8a22e0bd5fc88513d72e32ae8e"
-      },
-      "keySource": "http: https://homouniversalis.ai/.well-known/mcp-registry-auth",
-      "keyRecord": "MCPv1 record, registry login key",
-      "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-      "alg": "ed25519",
+      "declarationNamed": null,
+      "inForce": null,
+      "declaration": null,
+      "keySource": null,
+      "keyRecord": null,
+      "keyId": null,
+      "alg": null,
       "tools": {
-        "check": "run",
-        "result": "match",
-        "source": "remote",
-        "remote": "https://homouniversalis.ai/mcp/diamond?pillar=sacred-equation-crown",
-        "protocolVersion": "2026-07-28",
-        "era": "modern",
-        "pages": 1,
-        "reason": null
+        "check": "not_run",
+        "result": null,
+        "source": null,
+        "remote": null,
+        "protocolVersion": null,
+        "era": null,
+        "pages": null,
+        "reason": "the check stopped at declaration_unreachable, before the tool check"
       },
-      "toolSetDigest": {
-        "contract": {
-          "result": "match",
-          "declared": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA=",
-          "computed": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA="
-        },
-        "extras": {
-          "result": "match",
-          "declared": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A=",
-          "computed": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A="
-        },
-        "comparable": true
-      },
-      "newer": [
-        {
-          "path": "versions/1.14.1.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:6907abbca2dad00042de29d09d2b6475a357d4452103c1587bccb9d9a2bfa3c4",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        },
-        {
-          "path": "latest.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:6907abbca2dad00042de29d09d2b6475a357d4452103c1587bccb9d9a2bfa3c4",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        }
-      ],
-      "chain": [
-        {
-          "hash": "sha256:6907abbca2dad00042de29d09d2b6475a357d4452103c1587bccb9d9a2bfa3c4",
-          "format": "addon-declaration/0.2",
-          "issuedAt": "2026-12-02T13:25:00Z"
-        }
-      ],
-      "checked": [
-        "the served declaration is the one the listing names (its declaration hash equals the pointer hash)",
-        "the listing name and version equal the declaration's",
-        "the listing's remotes equal the declared remotes (https://homouniversalis.ai/mcp/diamond?pillar=sacred-equation-crown)",
-        "name: namespace covered by an http key at homouniversalis.ai",
-        "signature",
-        "time window",
-        "tool set digest (mcp-tool-set-digest/1): contract and extras"
-      ],
+      "toolSetDigest": null,
+      "newer": [],
+      "chain": [],
+      "checked": [],
       "notChecked": [
-        "chain link (previous declaration not given)"
+        "name, version and remotes against the listing (the check stopped at declaration_unreachable)",
+        "key lookup, signature and time window of the declaration the listing names (the check stopped at declaration_unreachable)",
+        "newer declarations for this version (versions/1.14.1.json and latest.json were not read) (the check stopped at declaration_unreachable)",
+        "tools (the check stopped at declaration_unreachable, before the tool check)"
       ],
       "notes": [],
       "requests": [
@@ -1798,39 +1173,7 @@
           "method": "GET",
           "rpc": null,
           "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/golay-code-error-correction-nist-sp-800-90a-hmac-drbg-csprng-deterministic-rng-ai-governance-eu-ai-act-iso-42001-nist-ai-rmf-gb-45438-tc260-w3c-vc-rational-arithmetic-crown/by-hash/6907abbca2dad00042de29d09d2b6475a357d4452103c1587bccb9d9a2bfa3c4.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "key lookup (http)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/mcp-registry-auth",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (versions/1.14.1.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/golay-code-error-correction-nist-sp-800-90a-hmac-drbg-csprng-deterministic-rng-ai-governance-eu-ai-act-iso-42001-nist-ai-rmf-gb-45438-tc260-w3c-vc-rational-arithmetic-crown/versions/1.14.1.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (latest.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/golay-code-error-correction-nist-sp-800-90a-hmac-drbg-csprng-deterministic-rng-ai-governance-eu-ai-act-iso-42001-nist-ai-rmf-gb-45438-tc260-w3c-vc-rational-arithmetic-crown/latest.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "mcp tools/list",
-          "method": "POST",
-          "rpc": "tools/list",
-          "url": "https://homouniversalis.ai/mcp/diamond?pillar=sacred-equation-crown",
-          "status": 200,
+          "status": 404,
           "error": null
         }
       ]
@@ -1845,106 +1188,44 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fmpc-multiparty-computation-quorum-secret-sharing-bgw-human-oversight-human-in-the-loop-article-14-post-quantum-pqc-dilithium-c2pa-sbom-cyclonedx-cyber-resilience-act-byzantine/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:37:59.629Z",
-      "durationMs": 1260,
-      "attempts": 1,
-      "state": "verified",
-      "exitCode": 0,
-      "reasons": [],
+      "checkedAt": "2026-12-26T12:55:32.633Z",
+      "durationMs": 250,
+      "attempts": 2,
+      "state": "declaration_unreachable",
+      "exitCode": 16,
+      "reasons": [
+        "the pointer URL answered HTTP 404"
+      ],
       "pointer": {
         "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/mpc-multiparty-computation-quorum-secret-sharing-bgw-human-oversight-human-in-the-loop-article-14-post-quantum-pqc-dilithium-c2pa-sbom-cyclonedx-cyber-resilience-act-byzantine/by-hash/4dda480e18ca9e7a7817c25f8b7dafb26e8b4658...",
         "hash": "sha256:4dda480e18ca9e7a7817c25f8b7dafb26e8b4658d5670217aee65840cb846540"
       },
-      "declarationNamed": {
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/mpc-multiparty-computation-quorum-secret-sharing-bgw-human-oversight-human-in-the-loop-article-14-post-quantum-pqc-dilithium-c2pa-sbom-cyclonedx-cyber-resilience-act-byzantine/by-hash/4dda480e18ca9e7a7817c25f8b7dafb26e8b4658...",
-        "hash": "sha256:4dda480e18ca9e7a7817c25f8b7dafb26e8b4658d5670217aee65840cb846540",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "inForce": {
-        "source": "pointer",
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/mpc-multiparty-computation-quorum-secret-sharing-bgw-human-oversight-human-in-the-loop-article-14-post-quantum-pqc-dilithium-c2pa-sbom-cyclonedx-cyber-resilience-act-byzantine/by-hash/4dda480e18ca9e7a7817c25f8b7dafb26e8b4658...",
-        "hash": "sha256:4dda480e18ca9e7a7817c25f8b7dafb26e8b4658d5670217aee65840cb846540",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "declaration": {
-        "of": "in_force",
-        "issuedAt": "2026-12-02T13:25:00Z",
-        "expiresAt": "2027-05-31T13:25:00Z",
-        "keyMethod": "http",
-        "keyDomain": "homouniversalis.ai",
-        "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-        "alg": "ed25519",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://homouniversalis.ai/mcp/diamond?pillar=sovereign-barycenter-mpc"
-          }
-        ],
-        "previous": "sha256:266db47114079791a6d79af41b7bc2e620e25603bed3472a71f9445061359644"
-      },
-      "keySource": "http: https://homouniversalis.ai/.well-known/mcp-registry-auth",
-      "keyRecord": "MCPv1 record, registry login key",
-      "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-      "alg": "ed25519",
+      "declarationNamed": null,
+      "inForce": null,
+      "declaration": null,
+      "keySource": null,
+      "keyRecord": null,
+      "keyId": null,
+      "alg": null,
       "tools": {
-        "check": "run",
-        "result": "match",
-        "source": "remote",
-        "remote": "https://homouniversalis.ai/mcp/diamond?pillar=sovereign-barycenter-mpc",
-        "protocolVersion": "2026-07-28",
-        "era": "modern",
-        "pages": 1,
-        "reason": null
+        "check": "not_run",
+        "result": null,
+        "source": null,
+        "remote": null,
+        "protocolVersion": null,
+        "era": null,
+        "pages": null,
+        "reason": "the check stopped at declaration_unreachable, before the tool check"
       },
-      "toolSetDigest": {
-        "contract": {
-          "result": "match",
-          "declared": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA=",
-          "computed": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA="
-        },
-        "extras": {
-          "result": "match",
-          "declared": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A=",
-          "computed": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A="
-        },
-        "comparable": true
-      },
-      "newer": [
-        {
-          "path": "versions/1.14.1.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:4dda480e18ca9e7a7817c25f8b7dafb26e8b4658d5670217aee65840cb846540",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        },
-        {
-          "path": "latest.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:4dda480e18ca9e7a7817c25f8b7dafb26e8b4658d5670217aee65840cb846540",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        }
-      ],
-      "chain": [
-        {
-          "hash": "sha256:4dda480e18ca9e7a7817c25f8b7dafb26e8b4658d5670217aee65840cb846540",
-          "format": "addon-declaration/0.2",
-          "issuedAt": "2026-12-02T13:25:00Z"
-        }
-      ],
-      "checked": [
-        "the served declaration is the one the listing names (its declaration hash equals the pointer hash)",
-        "the listing name and version equal the declaration's",
-        "the listing's remotes equal the declared remotes (https://homouniversalis.ai/mcp/diamond?pillar=sovereign-barycenter-mpc)",
-        "name: namespace covered by an http key at homouniversalis.ai",
-        "signature",
-        "time window",
-        "tool set digest (mcp-tool-set-digest/1): contract and extras"
-      ],
+      "toolSetDigest": null,
+      "newer": [],
+      "chain": [],
+      "checked": [],
       "notChecked": [
-        "chain link (previous declaration not given)"
+        "name, version and remotes against the listing (the check stopped at declaration_unreachable)",
+        "key lookup, signature and time window of the declaration the listing names (the check stopped at declaration_unreachable)",
+        "newer declarations for this version (versions/1.14.1.json and latest.json were not read) (the check stopped at declaration_unreachable)",
+        "tools (the check stopped at declaration_unreachable, before the tool check)"
       ],
       "notes": [],
       "requests": [
@@ -1961,39 +1242,7 @@
           "method": "GET",
           "rpc": null,
           "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/mpc-multiparty-computation-quorum-secret-sharing-bgw-human-oversight-human-in-the-loop-article-14-post-quantum-pqc-dilithium-c2pa-sbom-cyclonedx-cyber-resilience-act-byzantine/by-hash/4dda480e18ca9e7a7817c25f8b7dafb26e8b4658d5670217aee65840cb846540.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "key lookup (http)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/mcp-registry-auth",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (versions/1.14.1.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/mpc-multiparty-computation-quorum-secret-sharing-bgw-human-oversight-human-in-the-loop-article-14-post-quantum-pqc-dilithium-c2pa-sbom-cyclonedx-cyber-resilience-act-byzantine/versions/1.14.1.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (latest.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/mpc-multiparty-computation-quorum-secret-sharing-bgw-human-oversight-human-in-the-loop-article-14-post-quantum-pqc-dilithium-c2pa-sbom-cyclonedx-cyber-resilience-act-byzantine/latest.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "mcp tools/list",
-          "method": "POST",
-          "rpc": "tools/list",
-          "url": "https://homouniversalis.ai/mcp/diamond?pillar=sovereign-barycenter-mpc",
-          "status": 200,
+          "status": 404,
           "error": null
         }
       ]
@@ -2008,8 +1257,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fplanetary-planets-lunar-solar-ascendant-transits-retrograde-chiron-lilith-nodes-houses-divination-mystic-karma-dharma-fate-consciousness-awakening-archetypes-jungian/versions/1.5.3",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:38:00.892Z",
-      "durationMs": 1099,
+      "checkedAt": "2026-12-26T12:55:32.884Z",
+      "durationMs": 1478,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -2171,106 +1420,44 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Frobotics-ros2-humanoid-embodied-ai-safety-proxemics-eu-ai-act-ieee-7001-w3c-vc-verifiable-credentials-human-dignity-guardrails-compliance-audit/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:38:01.993Z",
-      "durationMs": 1273,
-      "attempts": 1,
-      "state": "verified",
-      "exitCode": 0,
-      "reasons": [],
+      "checkedAt": "2026-12-26T12:55:39.788Z",
+      "durationMs": 276,
+      "attempts": 2,
+      "state": "declaration_unreachable",
+      "exitCode": 16,
+      "reasons": [
+        "the pointer URL answered HTTP 404"
+      ],
       "pointer": {
         "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/robotics-ros2-humanoid-embodied-ai-safety-proxemics-eu-ai-act-ieee-7001-w3c-vc-verifiable-credentials-human-dignity-guardrails-compliance-audit/by-hash/d291c67cb62f28392db07a67c780f163bdf47879596cf57caaa33a6628e15d2d.json",
         "hash": "sha256:d291c67cb62f28392db07a67c780f163bdf47879596cf57caaa33a6628e15d2d"
       },
-      "declarationNamed": {
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/robotics-ros2-humanoid-embodied-ai-safety-proxemics-eu-ai-act-ieee-7001-w3c-vc-verifiable-credentials-human-dignity-guardrails-compliance-audit/by-hash/d291c67cb62f28392db07a67c780f163bdf47879596cf57caaa33a6628e15d2d.json",
-        "hash": "sha256:d291c67cb62f28392db07a67c780f163bdf47879596cf57caaa33a6628e15d2d",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "inForce": {
-        "source": "pointer",
-        "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/robotics-ros2-humanoid-embodied-ai-safety-proxemics-eu-ai-act-ieee-7001-w3c-vc-verifiable-credentials-human-dignity-guardrails-compliance-audit/by-hash/d291c67cb62f28392db07a67c780f163bdf47879596cf57caaa33a6628e15d2d.json",
-        "hash": "sha256:d291c67cb62f28392db07a67c780f163bdf47879596cf57caaa33a6628e15d2d",
-        "format": "addon-declaration/0.2",
-        "state": "valid"
-      },
-      "declaration": {
-        "of": "in_force",
-        "issuedAt": "2026-12-02T13:25:00Z",
-        "expiresAt": "2027-05-31T13:25:00Z",
-        "keyMethod": "http",
-        "keyDomain": "homouniversalis.ai",
-        "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-        "alg": "ed25519",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://homouniversalis.ai/mcp/diamond?pillar=humanoid-symbiosis"
-          }
-        ],
-        "previous": "sha256:3a88c770561bdc31ffec0c0f7a3ebacb0cf7e6caf7bc22bad75415d5715cd503"
-      },
-      "keySource": "http: https://homouniversalis.ai/.well-known/mcp-registry-auth",
-      "keyRecord": "MCPv1 record, registry login key",
-      "keyId": "sha256:bc7c6e0b46e15e934924916e0e5d3632989beb51e2dfbd7524186623bb47acff",
-      "alg": "ed25519",
+      "declarationNamed": null,
+      "inForce": null,
+      "declaration": null,
+      "keySource": null,
+      "keyRecord": null,
+      "keyId": null,
+      "alg": null,
       "tools": {
-        "check": "run",
-        "result": "match",
-        "source": "remote",
-        "remote": "https://homouniversalis.ai/mcp/diamond?pillar=humanoid-symbiosis",
-        "protocolVersion": "2026-07-28",
-        "era": "modern",
-        "pages": 1,
-        "reason": null
+        "check": "not_run",
+        "result": null,
+        "source": null,
+        "remote": null,
+        "protocolVersion": null,
+        "era": null,
+        "pages": null,
+        "reason": "the check stopped at declaration_unreachable, before the tool check"
       },
-      "toolSetDigest": {
-        "contract": {
-          "result": "match",
-          "declared": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA=",
-          "computed": "sha256-OJvAGBUxM7PgGRb1SM1DN7l0ym/LFscTnYona1mK7tA="
-        },
-        "extras": {
-          "result": "match",
-          "declared": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A=",
-          "computed": "sha256-/mNSF0kJljEdUeigaVHB1IYcWlwLeIfV6FSx/O74V/A="
-        },
-        "comparable": true
-      },
-      "newer": [
-        {
-          "path": "versions/1.14.1.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:d291c67cb62f28392db07a67c780f163bdf47879596cf57caaa33a6628e15d2d",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        },
-        {
-          "path": "latest.json",
-          "result": "same_as_pointer",
-          "hash": "sha256:d291c67cb62f28392db07a67c780f163bdf47879596cf57caaa33a6628e15d2d",
-          "format": "addon-declaration/0.2",
-          "reason": null
-        }
-      ],
-      "chain": [
-        {
-          "hash": "sha256:d291c67cb62f28392db07a67c780f163bdf47879596cf57caaa33a6628e15d2d",
-          "format": "addon-declaration/0.2",
-          "issuedAt": "2026-12-02T13:25:00Z"
-        }
-      ],
-      "checked": [
-        "the served declaration is the one the listing names (its declaration hash equals the pointer hash)",
-        "the listing name and version equal the declaration's",
-        "the listing's remotes equal the declared remotes (https://homouniversalis.ai/mcp/diamond?pillar=humanoid-symbiosis)",
-        "name: namespace covered by an http key at homouniversalis.ai",
-        "signature",
-        "time window",
-        "tool set digest (mcp-tool-set-digest/1): contract and extras"
-      ],
+      "toolSetDigest": null,
+      "newer": [],
+      "chain": [],
+      "checked": [],
       "notChecked": [
-        "chain link (previous declaration not given)"
+        "name, version and remotes against the listing (the check stopped at declaration_unreachable)",
+        "key lookup, signature and time window of the declaration the listing names (the check stopped at declaration_unreachable)",
+        "newer declarations for this version (versions/1.14.1.json and latest.json were not read) (the check stopped at declaration_unreachable)",
+        "tools (the check stopped at declaration_unreachable, before the tool check)"
       ],
       "notes": [],
       "requests": [
@@ -2287,39 +1474,7 @@
           "method": "GET",
           "rpc": null,
           "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/robotics-ros2-humanoid-embodied-ai-safety-proxemics-eu-ai-act-ieee-7001-w3c-vc-verifiable-credentials-human-dignity-guardrails-compliance-audit/by-hash/d291c67cb62f28392db07a67c780f163bdf47879596cf57caaa33a6628e15d2d.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "key lookup (http)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/mcp-registry-auth",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (versions/1.14.1.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/robotics-ros2-humanoid-embodied-ai-safety-proxemics-eu-ai-act-ieee-7001-w3c-vc-verifiable-credentials-human-dignity-guardrails-compliance-audit/versions/1.14.1.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "newer declaration (latest.json)",
-          "method": "GET",
-          "rpc": null,
-          "url": "https://homouniversalis.ai/.well-known/addon-declaration/ai.homouniversalis/robotics-ros2-humanoid-embodied-ai-safety-proxemics-eu-ai-act-ieee-7001-w3c-vc-verifiable-credentials-human-dignity-guardrails-compliance-audit/latest.json",
-          "status": 200,
-          "error": null
-        },
-        {
-          "purpose": "mcp tools/list",
-          "method": "POST",
-          "rpc": "tools/list",
-          "url": "https://homouniversalis.ai/mcp/diamond?pillar=humanoid-symbiosis",
-          "status": 200,
+          "status": 404,
           "error": null
         }
       ]
@@ -2334,8 +1489,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fviveka-oracle/versions/1.5.3",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:38:03.268Z",
-      "durationMs": 1099,
+      "checkedAt": "2026-12-26T12:55:40.065Z",
+      "durationMs": 1452,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -2497,8 +1652,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/com.rtlpdf%2Farabic-pdf/versions/1.0.1",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:38:04.368Z",
-      "durationMs": 1948,
+      "checkedAt": "2026-12-26T12:55:41.518Z",
+      "durationMs": 1377,
       "attempts": 1,
       "state": "tools_hash_mismatch",
       "exitCode": 8,
@@ -2661,8 +1816,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fcoding-agents/versions/1.0.4",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:38:06.317Z",
-      "durationMs": 2837,
+      "checkedAt": "2026-12-26T12:55:42.897Z",
+      "durationMs": 1246,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -2824,8 +1979,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fdomains/versions/1.0.2",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:38:09.317Z",
-      "durationMs": 1454,
+      "checkedAt": "2026-12-26T12:55:44.189Z",
+      "durationMs": 1006,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -2987,8 +2142,8 @@
       "registryStatus": "deprecated",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Femporion/versions/1.0.12",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:38:10.772Z",
-      "durationMs": 1510,
+      "checkedAt": "2026-12-26T12:55:45.197Z",
+      "durationMs": 861,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -3152,8 +2307,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fesim/versions/1.0.1",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:38:12.283Z",
-      "durationMs": 1636,
+      "checkedAt": "2026-12-26T12:55:46.060Z",
+      "durationMs": 585,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -3315,8 +2470,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fmcp-security/versions/1.0.10",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:38:13.921Z",
-      "durationMs": 1546,
+      "checkedAt": "2026-12-26T12:55:46.646Z",
+      "durationMs": 1284,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -3478,8 +2633,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fsymmartys/versions/1.0.11",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:38:15.469Z",
-      "durationMs": 1657,
+      "checkedAt": "2026-12-26T12:55:47.932Z",
+      "durationMs": 715,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -3641,8 +2796,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fweather/versions/1.0.2",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:38:17.127Z",
-      "durationMs": 1246,
+      "checkedAt": "2026-12-26T12:55:48.649Z",
+      "durationMs": 1461,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -3804,8 +2959,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fx402-jobs/versions/1.0.1",
       "pointerInList": true,
-      "checkedAt": "2026-12-25T13:38:18.375Z",
-      "durationMs": 1112,
+      "checkedAt": "2026-12-26T12:55:50.112Z",
+      "durationMs": 494,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
