@@ -1,13 +1,13 @@
 {
   "schema": "declaredlist/scan-1",
-  "scanStartedAt": "2027-01-01T14:52:39.296Z",
-  "scanFinishedAt": "2027-01-01T14:54:34.869Z",
-  "durationSeconds": 116,
+  "scanStartedAt": "2027-01-02T13:33:36.012Z",
+  "scanFinishedAt": "2027-01-02T13:35:44.240Z",
+  "durationSeconds": 128,
   "resumed": 0,
   "registry": "https://registry.modelcontextprotocol.io",
   "coverage": {
     "mode": "updated_since",
-    "since": "2026-12-31T12:24:13.668Z",
+    "since": "2027-01-01T12:52:39.296Z",
     "lastFullPass": {
       "startedAt": "2026-12-27T13:04:41.519Z",
       "finishedAt": "2026-12-27T13:23:58.232Z",
@@ -28,18 +28,18 @@
     "command": "check-listing --fetch-tools"
   },
   "counts": {
-    "listingsScanned": 3499,
-    "pages": 35,
+    "listingsScanned": 5002,
+    "pages": 51,
     "rowsWithoutName": 0,
-    "withPublisherMetadata": 289,
-    "pointersInListRead": 0,
+    "withPublisherMetadata": 123,
+    "pointersInListRead": 7,
     "checked": 24,
     "listed": 24,
     "withdrawn": 0,
     "byState": {
       "declaration_unreachable": 9,
-      "verified": 14,
-      "tools_hash_mismatch": 1
+      "verified": 13,
+      "tools_hash_mismatch": 2
     }
   },
   "listings": [
@@ -53,8 +53,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fa2a-agent2agent-mcp-symbiotic-bridge-macaroons-capability-attenuation-tool-poisoning-rug-pull-schema-drift-merkle-dag-provenance-confused-deputy-swarm-security/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:53:19.595Z",
-      "durationMs": 398,
+      "checkedAt": "2027-01-02T13:34:32.341Z",
+      "durationMs": 399,
       "attempts": 2,
       "state": "declaration_unreachable",
       "exitCode": 16,
@@ -122,8 +122,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Facademic-scholar-bibliography-gbt-7714-orcid-doi-issn-isbn-retraction-meta-analysis-literature-review-knowledge-graph-mind-map-research-integrity-credit-cangzhou-pacioli/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:53:25.857Z",
-      "durationMs": 400,
+      "checkedAt": "2027-01-02T13:34:38.607Z",
+      "durationMs": 370,
       "attempts": 2,
       "state": "declaration_unreachable",
       "exitCode": 16,
@@ -191,8 +191,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Falgorithmic-fairness-disparate-impact-bias-audit-nyc-local-law-144-counterfactual-recourse-iso-42001-nist-ai-rmf-california-ab-2013-sparse-merkle-revocation-ai-governance/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:53:32.113Z",
-      "durationMs": 393,
+      "checkedAt": "2027-01-02T13:34:44.915Z",
+      "durationMs": 384,
       "attempts": 2,
       "state": "declaration_unreachable",
       "exitCode": 16,
@@ -260,8 +260,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fastrologia-horoscopo-carta-natal-sinastria-oraculo-efemerides-constelaciones-familiares-tarot-bazi-maya-ching-cabala-diseno-humano-arquetipos-espiritual-alma-destino-ancestors/versions/1.5.3",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:53:32.507Z",
-      "durationMs": 1651,
+      "checkedAt": "2027-01-02T13:34:45.300Z",
+      "durationMs": 1719,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -423,8 +423,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fastrology-swiss-ephemeris-natal-chart-synastry-horoscope-zodiac-draconic-astronomy-cosmos-cosmic-soul-spiritual-esoteric-destiny-numerology-meditation/versions/1.5.3",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:53:34.160Z",
-      "durationMs": 1082,
+      "checkedAt": "2027-01-02T13:34:47.021Z",
+      "durationMs": 1085,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -586,8 +586,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fbazi-ba-zi-tarot-vedic-jyotish-nakshatra-mayan-iching-i-ching-human-design-humandesign-kabbalah-alchemy-karmic-compatibility-family-constellation/versions/1.5.3",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:53:35.244Z",
-      "durationMs": 1062,
+      "checkedAt": "2027-01-02T13:34:48.108Z",
+      "durationMs": 1078,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -749,8 +749,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fcryptography-merkle-tree-rfc6962-jws-ed25519-es256-zero-knowledge-python-ast-code-audit-formal-verification-mutation-testing-reed-muller-multi-agent-deep-think-crucible-barycenter/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:53:41.545Z",
-      "durationMs": 376,
+      "checkedAt": "2027-01-02T13:34:54.455Z",
+      "durationMs": 396,
       "attempts": 2,
       "state": "declaration_unreachable",
       "exitCode": 16,
@@ -818,8 +818,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fdiamond-verifier/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:53:47.803Z",
-      "durationMs": 395,
+      "checkedAt": "2027-01-02T13:35:00.708Z",
+      "durationMs": 369,
       "attempts": 2,
       "state": "declaration_unreachable",
       "exitCode": 16,
@@ -887,8 +887,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fdouble-entry-accounting-financial-audit-reconciliation-xbrl-dora-compliance-sox-404-rag-citation-verification-hallucination-spreadsheet-gb-45438-tc260-pipl-veritas/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:53:54.050Z",
-      "durationMs": 408,
+      "checkedAt": "2027-01-02T13:35:06.960Z",
+      "durationMs": 379,
       "attempts": 2,
       "state": "declaration_unreachable",
       "exitCode": 16,
@@ -956,8 +956,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Ffour-pillars-tzolkin-dreamspell-hexagram-gene-keys-genekeys-sephiroth-tree-of-life-gematria-arcana-chakras-kundalini-ayurveda-elements-relationship-matchmaking-couple-lineage/versions/1.5.3",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:53:54.459Z",
-      "durationMs": 2361,
+      "checkedAt": "2027-01-02T13:35:07.340Z",
+      "durationMs": 1775,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -1119,8 +1119,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fgolay-code-error-correction-nist-sp-800-90a-hmac-drbg-csprng-deterministic-rng-ai-governance-eu-ai-act-iso-42001-nist-ai-rmf-gb-45438-tc260-w3c-vc-rational-arithmetic-crown/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:54:02.079Z",
-      "durationMs": 387,
+      "checkedAt": "2027-01-02T13:35:14.382Z",
+      "durationMs": 378,
       "attempts": 2,
       "state": "declaration_unreachable",
       "exitCode": 16,
@@ -1188,8 +1188,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fmpc-multiparty-computation-quorum-secret-sharing-bgw-human-oversight-human-in-the-loop-article-14-post-quantum-pqc-dilithium-c2pa-sbom-cyclonedx-cyber-resilience-act-byzantine/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:54:08.342Z",
-      "durationMs": 396,
+      "checkedAt": "2027-01-02T13:35:20.645Z",
+      "durationMs": 382,
       "attempts": 2,
       "state": "declaration_unreachable",
       "exitCode": 16,
@@ -1257,8 +1257,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fplanetary-planets-lunar-solar-ascendant-transits-retrograde-chiron-lilith-nodes-houses-divination-mystic-karma-dharma-fate-consciousness-awakening-archetypes-jungian/versions/1.5.3",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:54:08.740Z",
-      "durationMs": 1648,
+      "checkedAt": "2027-01-02T13:35:21.028Z",
+      "durationMs": 1719,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -1420,8 +1420,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Frobotics-ros2-humanoid-embodied-ai-safety-proxemics-eu-ai-act-ieee-7001-w3c-vc-verifiable-credentials-human-dignity-guardrails-compliance-audit/versions/1.14.1",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:54:15.643Z",
-      "durationMs": 386,
+      "checkedAt": "2027-01-02T13:35:28.010Z",
+      "durationMs": 378,
       "attempts": 2,
       "state": "declaration_unreachable",
       "exitCode": 16,
@@ -1489,8 +1489,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/ai.homouniversalis%2Fviveka-oracle/versions/1.5.3",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:54:16.030Z",
-      "durationMs": 1710,
+      "checkedAt": "2027-01-02T13:35:28.389Z",
+      "durationMs": 1670,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -1652,8 +1652,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/com.rtlpdf%2Farabic-pdf/versions/1.0.1",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:54:17.743Z",
-      "durationMs": 1625,
+      "checkedAt": "2027-01-02T13:35:30.061Z",
+      "durationMs": 2055,
       "attempts": 1,
       "state": "tools_hash_mismatch",
       "exitCode": 8,
@@ -1808,41 +1808,41 @@
     },
     {
       "name": "dev.modelmarket/coding-agents",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "title": "Checks for coding agents — packages and MCP servers",
       "description": "Before npm/pip install or connecting an MCP server: is the package real, which server fits. Free.",
-      "websiteUrl": "https://modelmarket.dev/tools/mcp",
-      "publishedAt": "2026-12-14T15:04:56.199823Z",
+      "websiteUrl": "https://modelmarket.dev/tools/mcp?from=registry#dev",
+      "publishedAt": "2027-01-02T10:16:43.246012Z",
       "registryStatus": "active",
-      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fcoding-agents/versions/1.0.4",
+      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fcoding-agents/versions/1.0.5",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:54:19.370Z",
-      "durationMs": 2151,
+      "checkedAt": "2027-01-02T13:35:32.117Z",
+      "durationMs": 2491,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
       "reasons": [],
       "pointer": {
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/coding-agents/by-hash/a97ac76d24a112dc378bdf21ae12545e056ce1b60ba4a0d9b7b220053deaeba5.json",
-        "hash": "sha256:a97ac76d24a112dc378bdf21ae12545e056ce1b60ba4a0d9b7b220053deaeba5"
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/coding-agents/by-hash/ff680248cdf50501dc3272da67d476ca20eb2669c925ed9ca068be5078e4735f.json",
+        "hash": "sha256:ff680248cdf50501dc3272da67d476ca20eb2669c925ed9ca068be5078e4735f"
       },
       "declarationNamed": {
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/coding-agents/by-hash/a97ac76d24a112dc378bdf21ae12545e056ce1b60ba4a0d9b7b220053deaeba5.json",
-        "hash": "sha256:a97ac76d24a112dc378bdf21ae12545e056ce1b60ba4a0d9b7b220053deaeba5",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/coding-agents/by-hash/ff680248cdf50501dc3272da67d476ca20eb2669c925ed9ca068be5078e4735f.json",
+        "hash": "sha256:ff680248cdf50501dc3272da67d476ca20eb2669c925ed9ca068be5078e4735f",
         "format": "addon-declaration/0.2",
         "state": "valid"
       },
       "inForce": {
         "source": "pointer",
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/coding-agents/by-hash/a97ac76d24a112dc378bdf21ae12545e056ce1b60ba4a0d9b7b220053deaeba5.json",
-        "hash": "sha256:a97ac76d24a112dc378bdf21ae12545e056ce1b60ba4a0d9b7b220053deaeba5",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/coding-agents/by-hash/ff680248cdf50501dc3272da67d476ca20eb2669c925ed9ca068be5078e4735f.json",
+        "hash": "sha256:ff680248cdf50501dc3272da67d476ca20eb2669c925ed9ca068be5078e4735f",
         "format": "addon-declaration/0.2",
         "state": "valid"
       },
       "declaration": {
         "of": "in_force",
-        "issuedAt": "2026-12-14T15:03:09Z",
-        "expiresAt": "2027-06-12T15:03:09Z",
+        "issuedAt": "2027-01-02T09:58:00Z",
+        "expiresAt": "2027-07-01T09:58:00Z",
         "keyMethod": "http",
         "keyDomain": "modelmarket.dev",
         "keyId": "sha256:caff01d70193e8c6bd7e2eefd007705f5a6a0e29a48b479d5eec0a21f1ffffa2",
@@ -1884,7 +1884,7 @@
       },
       "newer": [
         {
-          "path": "versions/1.0.4.json",
+          "path": "versions/1.0.5.json",
           "result": "absent",
           "hash": null,
           "format": null,
@@ -1900,9 +1900,9 @@
       ],
       "chain": [
         {
-          "hash": "sha256:a97ac76d24a112dc378bdf21ae12545e056ce1b60ba4a0d9b7b220053deaeba5",
+          "hash": "sha256:ff680248cdf50501dc3272da67d476ca20eb2669c925ed9ca068be5078e4735f",
           "format": "addon-declaration/0.2",
-          "issuedAt": "2026-12-14T15:03:09Z"
+          "issuedAt": "2027-01-02T09:58:00Z"
         }
       ],
       "checked": [
@@ -1923,7 +1923,7 @@
           "purpose": "registry listing",
           "method": "GET",
           "rpc": null,
-          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fcoding-agents/versions/1.0.4",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fcoding-agents/versions/1.0.5",
           "status": 200,
           "error": null
         },
@@ -1931,7 +1931,7 @@
           "purpose": "declaration named by the listing",
           "method": "GET",
           "rpc": null,
-          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/coding-agents/by-hash/a97ac76d24a112dc378bdf21ae12545e056ce1b60ba4a0d9b7b220053deaeba5.json",
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/coding-agents/by-hash/ff680248cdf50501dc3272da67d476ca20eb2669c925ed9ca068be5078e4735f.json",
           "status": 200,
           "error": null
         },
@@ -1944,10 +1944,10 @@
           "error": null
         },
         {
-          "purpose": "newer declaration (versions/1.0.4.json)",
+          "purpose": "newer declaration (versions/1.0.5.json)",
           "method": "GET",
           "rpc": null,
-          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/coding-agents/versions/1.0.4.json",
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/coding-agents/versions/1.0.5.json",
           "status": 404,
           "error": null
         },
@@ -1971,41 +1971,41 @@
     },
     {
       "name": "dev.modelmarket/domains",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "title": "Domain availability and quotes (demo)",
       "description": "Is a .com/.net/.org name free, and a signed one-year quote. Demo seller, orders refused. Free.",
-      "websiteUrl": "https://modelmarket.dev/tools/",
-      "publishedAt": "2026-12-12T18:36:59.815186Z",
+      "websiteUrl": "https://modelmarket.dev/tools/mcp?from=registry#domains",
+      "publishedAt": "2027-01-01T16:58:51.04831Z",
       "registryStatus": "active",
-      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fdomains/versions/1.0.2",
+      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fdomains/versions/1.0.3",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:54:21.523Z",
-      "durationMs": 1985,
+      "checkedAt": "2027-01-02T13:35:34.609Z",
+      "durationMs": 1756,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
       "reasons": [],
       "pointer": {
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/domains/by-hash/dda2613a4232b19e8c294f2210245b46225a4c754fb6957ecb566ebd0d982fc6.json",
-        "hash": "sha256:dda2613a4232b19e8c294f2210245b46225a4c754fb6957ecb566ebd0d982fc6"
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/domains/by-hash/0001d0639f2ce4ddbd8fbaab723172a524dc9a84d78971cbe16fd48111ab6f46.json",
+        "hash": "sha256:0001d0639f2ce4ddbd8fbaab723172a524dc9a84d78971cbe16fd48111ab6f46"
       },
       "declarationNamed": {
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/domains/by-hash/dda2613a4232b19e8c294f2210245b46225a4c754fb6957ecb566ebd0d982fc6.json",
-        "hash": "sha256:dda2613a4232b19e8c294f2210245b46225a4c754fb6957ecb566ebd0d982fc6",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/domains/by-hash/0001d0639f2ce4ddbd8fbaab723172a524dc9a84d78971cbe16fd48111ab6f46.json",
+        "hash": "sha256:0001d0639f2ce4ddbd8fbaab723172a524dc9a84d78971cbe16fd48111ab6f46",
         "format": "addon-declaration/0.2",
         "state": "valid"
       },
       "inForce": {
         "source": "pointer",
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/domains/by-hash/dda2613a4232b19e8c294f2210245b46225a4c754fb6957ecb566ebd0d982fc6.json",
-        "hash": "sha256:dda2613a4232b19e8c294f2210245b46225a4c754fb6957ecb566ebd0d982fc6",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/domains/by-hash/0001d0639f2ce4ddbd8fbaab723172a524dc9a84d78971cbe16fd48111ab6f46.json",
+        "hash": "sha256:0001d0639f2ce4ddbd8fbaab723172a524dc9a84d78971cbe16fd48111ab6f46",
         "format": "addon-declaration/0.2",
         "state": "valid"
       },
       "declaration": {
         "of": "in_force",
-        "issuedAt": "2026-12-12T18:35:54Z",
-        "expiresAt": "2027-06-10T18:35:54Z",
+        "issuedAt": "2027-01-01T16:54:33Z",
+        "expiresAt": "2027-06-30T16:54:33Z",
         "keyMethod": "http",
         "keyDomain": "modelmarket.dev",
         "keyId": "sha256:caff01d70193e8c6bd7e2eefd007705f5a6a0e29a48b479d5eec0a21f1ffffa2",
@@ -2047,7 +2047,7 @@
       },
       "newer": [
         {
-          "path": "versions/1.0.2.json",
+          "path": "versions/1.0.3.json",
           "result": "absent",
           "hash": null,
           "format": null,
@@ -2063,9 +2063,9 @@
       ],
       "chain": [
         {
-          "hash": "sha256:dda2613a4232b19e8c294f2210245b46225a4c754fb6957ecb566ebd0d982fc6",
+          "hash": "sha256:0001d0639f2ce4ddbd8fbaab723172a524dc9a84d78971cbe16fd48111ab6f46",
           "format": "addon-declaration/0.2",
-          "issuedAt": "2026-12-12T18:35:54Z"
+          "issuedAt": "2027-01-01T16:54:33Z"
         }
       ],
       "checked": [
@@ -2086,7 +2086,7 @@
           "purpose": "registry listing",
           "method": "GET",
           "rpc": null,
-          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fdomains/versions/1.0.2",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fdomains/versions/1.0.3",
           "status": 200,
           "error": null
         },
@@ -2094,7 +2094,7 @@
           "purpose": "declaration named by the listing",
           "method": "GET",
           "rpc": null,
-          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/domains/by-hash/dda2613a4232b19e8c294f2210245b46225a4c754fb6957ecb566ebd0d982fc6.json",
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/domains/by-hash/0001d0639f2ce4ddbd8fbaab723172a524dc9a84d78971cbe16fd48111ab6f46.json",
           "status": 200,
           "error": null
         },
@@ -2107,10 +2107,10 @@
           "error": null
         },
         {
-          "purpose": "newer declaration (versions/1.0.2.json)",
+          "purpose": "newer declaration (versions/1.0.3.json)",
           "method": "GET",
           "rpc": null,
-          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/domains/versions/1.0.2.json",
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/domains/versions/1.0.3.json",
           "status": 404,
           "error": null
         },
@@ -2134,41 +2134,41 @@
     },
     {
       "name": "dev.modelmarket/emporion",
-      "version": "1.0.12",
+      "version": "1.0.13",
       "title": "SYMMARTYS (formerly EMPORION) — compliance checks from public registers",
       "description": "Compliance and KYB checks: sanctions screening, EU VAT and EORI, company and LEI lookup. Free.",
-      "websiteUrl": "https://modelmarket.dev/tools/",
-      "publishedAt": "2026-12-14T15:04:55.611215Z",
+      "websiteUrl": "https://modelmarket.dev/tools/mcp?from=registry-emporion#symmartys",
+      "publishedAt": "2027-01-01T16:58:52.10635Z",
       "registryStatus": "deprecated",
-      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Femporion/versions/1.0.12",
+      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Femporion/versions/1.0.13",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:54:23.509Z",
-      "durationMs": 1924,
+      "checkedAt": "2027-01-02T13:35:36.367Z",
+      "durationMs": 1303,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
       "reasons": [],
       "pointer": {
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/emporion/by-hash/45c0268730383f80947b1b3bbceb660f3256547330e27e05cbc1f1733b2d5b3d.json",
-        "hash": "sha256:45c0268730383f80947b1b3bbceb660f3256547330e27e05cbc1f1733b2d5b3d"
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/emporion/by-hash/6eab7e00666b080b9f28d4e1097b675ec910ad2c6a50e6718b9b8aaeb396fc56.json",
+        "hash": "sha256:6eab7e00666b080b9f28d4e1097b675ec910ad2c6a50e6718b9b8aaeb396fc56"
       },
       "declarationNamed": {
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/emporion/by-hash/45c0268730383f80947b1b3bbceb660f3256547330e27e05cbc1f1733b2d5b3d.json",
-        "hash": "sha256:45c0268730383f80947b1b3bbceb660f3256547330e27e05cbc1f1733b2d5b3d",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/emporion/by-hash/6eab7e00666b080b9f28d4e1097b675ec910ad2c6a50e6718b9b8aaeb396fc56.json",
+        "hash": "sha256:6eab7e00666b080b9f28d4e1097b675ec910ad2c6a50e6718b9b8aaeb396fc56",
         "format": "addon-declaration/0.2",
         "state": "valid"
       },
       "inForce": {
         "source": "pointer",
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/emporion/by-hash/45c0268730383f80947b1b3bbceb660f3256547330e27e05cbc1f1733b2d5b3d.json",
-        "hash": "sha256:45c0268730383f80947b1b3bbceb660f3256547330e27e05cbc1f1733b2d5b3d",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/emporion/by-hash/6eab7e00666b080b9f28d4e1097b675ec910ad2c6a50e6718b9b8aaeb396fc56.json",
+        "hash": "sha256:6eab7e00666b080b9f28d4e1097b675ec910ad2c6a50e6718b9b8aaeb396fc56",
         "format": "addon-declaration/0.2",
         "state": "valid"
       },
       "declaration": {
         "of": "in_force",
-        "issuedAt": "2026-12-14T15:03:09Z",
-        "expiresAt": "2027-06-12T15:03:09Z",
+        "issuedAt": "2027-01-01T16:54:33Z",
+        "expiresAt": "2027-06-30T16:54:33Z",
         "keyMethod": "http",
         "keyDomain": "modelmarket.dev",
         "keyId": "sha256:caff01d70193e8c6bd7e2eefd007705f5a6a0e29a48b479d5eec0a21f1ffffa2",
@@ -2210,7 +2210,7 @@
       },
       "newer": [
         {
-          "path": "versions/1.0.12.json",
+          "path": "versions/1.0.13.json",
           "result": "absent",
           "hash": null,
           "format": null,
@@ -2226,9 +2226,9 @@
       ],
       "chain": [
         {
-          "hash": "sha256:45c0268730383f80947b1b3bbceb660f3256547330e27e05cbc1f1733b2d5b3d",
+          "hash": "sha256:6eab7e00666b080b9f28d4e1097b675ec910ad2c6a50e6718b9b8aaeb396fc56",
           "format": "addon-declaration/0.2",
-          "issuedAt": "2026-12-14T15:03:09Z"
+          "issuedAt": "2027-01-01T16:54:33Z"
         }
       ],
       "checked": [
@@ -2251,7 +2251,7 @@
           "purpose": "registry listing",
           "method": "GET",
           "rpc": null,
-          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Femporion/versions/1.0.12",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Femporion/versions/1.0.13",
           "status": 200,
           "error": null
         },
@@ -2259,7 +2259,7 @@
           "purpose": "declaration named by the listing",
           "method": "GET",
           "rpc": null,
-          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/emporion/by-hash/45c0268730383f80947b1b3bbceb660f3256547330e27e05cbc1f1733b2d5b3d.json",
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/emporion/by-hash/6eab7e00666b080b9f28d4e1097b675ec910ad2c6a50e6718b9b8aaeb396fc56.json",
           "status": 200,
           "error": null
         },
@@ -2272,10 +2272,10 @@
           "error": null
         },
         {
-          "purpose": "newer declaration (versions/1.0.12.json)",
+          "purpose": "newer declaration (versions/1.0.13.json)",
           "method": "GET",
           "rpc": null,
-          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/emporion/versions/1.0.12.json",
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/emporion/versions/1.0.13.json",
           "status": 404,
           "error": null
         },
@@ -2307,8 +2307,8 @@
       "registryStatus": "active",
       "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fesim/versions/1.0.2",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:54:25.434Z",
-      "durationMs": 1862,
+      "checkedAt": "2027-01-02T13:35:37.672Z",
+      "durationMs": 1755,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
@@ -2462,41 +2462,43 @@
     },
     {
       "name": "dev.modelmarket/mcp-security",
-      "version": "1.0.10",
+      "version": "1.0.12",
       "title": "MCP security checks — WARDEN and HISTOR",
-      "description": "Check an MCP server by its address, scan tool definitions, count tool-list tokens. Free.",
-      "websiteUrl": "https://modelmarket.dev/tools/",
-      "publishedAt": "2026-12-21T20:46:08.353087Z",
+      "description": "Compare MCP tools and schema changes by date with HISTOR. Scan tool definitions with WARDEN. Free.",
+      "websiteUrl": "https://modelmarket.dev/tools/mcp?from=registry#security",
+      "publishedAt": "2027-01-01T19:38:04.16767Z",
       "registryStatus": "active",
-      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fmcp-security/versions/1.0.10",
+      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fmcp-security/versions/1.0.12",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:54:27.298Z",
-      "durationMs": 2096,
+      "checkedAt": "2027-01-02T13:35:39.429Z",
+      "durationMs": 1316,
       "attempts": 1,
-      "state": "verified",
-      "exitCode": 0,
-      "reasons": [],
+      "state": "tools_hash_mismatch",
+      "exitCode": 8,
+      "reasons": [
+        "the contract digest differs: declared sha256-xgw/7CwtoSsra761vAF+uFJpTV3HHd2kQ8o1qihTIsM=, computed sha256-fj2teN6yQcF8LU/cEioh8tMOxdAy4UOALiJiOow5OuI=. A tool was added, removed or renamed, or a description, inputSchema or outputSchema changed: the tools a model calls are not the declared ones"
+      ],
       "pointer": {
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/mcp-security/by-hash/d547c02ac29c0e7479c010927bdf3c877e6a3118513144ff1188f17be383b590.json",
-        "hash": "sha256:d547c02ac29c0e7479c010927bdf3c877e6a3118513144ff1188f17be383b590"
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/mcp-security/by-hash/d5a863148a7a7fd504903a8922ce53ec4048015981acbd2e0e8da6a6f73fc3e2.json",
+        "hash": "sha256:d5a863148a7a7fd504903a8922ce53ec4048015981acbd2e0e8da6a6f73fc3e2"
       },
       "declarationNamed": {
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/mcp-security/by-hash/d547c02ac29c0e7479c010927bdf3c877e6a3118513144ff1188f17be383b590.json",
-        "hash": "sha256:d547c02ac29c0e7479c010927bdf3c877e6a3118513144ff1188f17be383b590",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/mcp-security/by-hash/d5a863148a7a7fd504903a8922ce53ec4048015981acbd2e0e8da6a6f73fc3e2.json",
+        "hash": "sha256:d5a863148a7a7fd504903a8922ce53ec4048015981acbd2e0e8da6a6f73fc3e2",
         "format": "addon-declaration/0.2",
         "state": "valid"
       },
       "inForce": {
         "source": "pointer",
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/mcp-security/by-hash/d547c02ac29c0e7479c010927bdf3c877e6a3118513144ff1188f17be383b590.json",
-        "hash": "sha256:d547c02ac29c0e7479c010927bdf3c877e6a3118513144ff1188f17be383b590",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/mcp-security/by-hash/d5a863148a7a7fd504903a8922ce53ec4048015981acbd2e0e8da6a6f73fc3e2.json",
+        "hash": "sha256:d5a863148a7a7fd504903a8922ce53ec4048015981acbd2e0e8da6a6f73fc3e2",
         "format": "addon-declaration/0.2",
-        "state": "valid"
+        "state": "tools_hash_mismatch"
       },
       "declaration": {
         "of": "in_force",
-        "issuedAt": "2026-12-21T20:43:38Z",
-        "expiresAt": "2027-06-19T20:43:38Z",
+        "issuedAt": "2027-01-01T19:36:29Z",
+        "expiresAt": "2027-06-30T19:36:29Z",
         "keyMethod": "http",
         "keyDomain": "modelmarket.dev",
         "keyId": "sha256:caff01d70193e8c6bd7e2eefd007705f5a6a0e29a48b479d5eec0a21f1ffffa2",
@@ -2515,7 +2517,7 @@
       "alg": "ed25519",
       "tools": {
         "check": "run",
-        "result": "match",
+        "result": "mismatch",
         "source": "remote",
         "remote": "https://modelmarket.dev/tools/mcp/security",
         "protocolVersion": "2026-07-28",
@@ -2525,20 +2527,20 @@
       },
       "toolSetDigest": {
         "contract": {
-          "result": "match",
-          "declared": "sha256-eiydQGg6PcqFgmGED1wsXSY6VA5swRVEwJcoaZdGQLg=",
-          "computed": "sha256-eiydQGg6PcqFgmGED1wsXSY6VA5swRVEwJcoaZdGQLg="
+          "result": "mismatch",
+          "declared": "sha256-xgw/7CwtoSsra761vAF+uFJpTV3HHd2kQ8o1qihTIsM=",
+          "computed": "sha256-fj2teN6yQcF8LU/cEioh8tMOxdAy4UOALiJiOow5OuI="
         },
         "extras": {
           "result": "match",
-          "declared": "sha256-X2fxtBtGZSmWBGoQkhaNh16etRuOfBQk8+bU5vjnFr8=",
-          "computed": "sha256-X2fxtBtGZSmWBGoQkhaNh16etRuOfBQk8+bU5vjnFr8="
+          "declared": "sha256-zbLLgNAsffbVv35NBjhQZZl3lOjIn1EPwEa//1A8V+w=",
+          "computed": "sha256-zbLLgNAsffbVv35NBjhQZZl3lOjIn1EPwEa//1A8V+w="
         },
         "comparable": true
       },
       "newer": [
         {
-          "path": "versions/1.0.10.json",
+          "path": "versions/1.0.12.json",
           "result": "absent",
           "hash": null,
           "format": null,
@@ -2554,9 +2556,9 @@
       ],
       "chain": [
         {
-          "hash": "sha256:d547c02ac29c0e7479c010927bdf3c877e6a3118513144ff1188f17be383b590",
+          "hash": "sha256:d5a863148a7a7fd504903a8922ce53ec4048015981acbd2e0e8da6a6f73fc3e2",
           "format": "addon-declaration/0.2",
-          "issuedAt": "2026-12-21T20:43:38Z"
+          "issuedAt": "2027-01-01T19:36:29Z"
         }
       ],
       "checked": [
@@ -2565,8 +2567,7 @@
         "the listing's remotes equal the declared remotes (https://modelmarket.dev/tools/mcp/security)",
         "name: namespace covered by an http key at modelmarket.dev",
         "signature",
-        "time window",
-        "tool set digest (mcp-tool-set-digest/1): contract and extras"
+        "time window"
       ],
       "notChecked": [
         "chain link (this declaration names no previous declaration)"
@@ -2577,7 +2578,7 @@
           "purpose": "registry listing",
           "method": "GET",
           "rpc": null,
-          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fmcp-security/versions/1.0.10",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fmcp-security/versions/1.0.12",
           "status": 200,
           "error": null
         },
@@ -2585,7 +2586,7 @@
           "purpose": "declaration named by the listing",
           "method": "GET",
           "rpc": null,
-          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/mcp-security/by-hash/d547c02ac29c0e7479c010927bdf3c877e6a3118513144ff1188f17be383b590.json",
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/mcp-security/by-hash/d5a863148a7a7fd504903a8922ce53ec4048015981acbd2e0e8da6a6f73fc3e2.json",
           "status": 200,
           "error": null
         },
@@ -2598,10 +2599,10 @@
           "error": null
         },
         {
-          "purpose": "newer declaration (versions/1.0.10.json)",
+          "purpose": "newer declaration (versions/1.0.12.json)",
           "method": "GET",
           "rpc": null,
-          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/mcp-security/versions/1.0.10.json",
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/mcp-security/versions/1.0.12.json",
           "status": 404,
           "error": null
         },
@@ -2625,41 +2626,41 @@
     },
     {
       "name": "dev.modelmarket/symmartys",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "title": "SYMMARTYS — compliance checks from public registers",
       "description": "Compliance and KYB checks: sanctions screening, EU VAT and EORI, company and LEI lookup. Free.",
-      "websiteUrl": "https://modelmarket.dev/tools/",
-      "publishedAt": "2026-12-14T15:04:55.968045Z",
+      "websiteUrl": "https://modelmarket.dev/tools/mcp?from=registry#symmartys",
+      "publishedAt": "2027-01-01T16:58:25.708498Z",
       "registryStatus": "active",
-      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fsymmartys/versions/1.0.11",
+      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fsymmartys/versions/1.0.12",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:54:29.396Z",
-      "durationMs": 1872,
+      "checkedAt": "2027-01-02T13:35:40.746Z",
+      "durationMs": 1101,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
       "reasons": [],
       "pointer": {
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/symmartys/by-hash/50c60cb861dbfb3d15ed231c60e394579d1d89183b23c66f88b1785cb5c75866.json",
-        "hash": "sha256:50c60cb861dbfb3d15ed231c60e394579d1d89183b23c66f88b1785cb5c75866"
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/symmartys/by-hash/4757732bdd2e03e7517059374800e579991f53067a73c175c442e8fab935c568.json",
+        "hash": "sha256:4757732bdd2e03e7517059374800e579991f53067a73c175c442e8fab935c568"
       },
       "declarationNamed": {
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/symmartys/by-hash/50c60cb861dbfb3d15ed231c60e394579d1d89183b23c66f88b1785cb5c75866.json",
-        "hash": "sha256:50c60cb861dbfb3d15ed231c60e394579d1d89183b23c66f88b1785cb5c75866",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/symmartys/by-hash/4757732bdd2e03e7517059374800e579991f53067a73c175c442e8fab935c568.json",
+        "hash": "sha256:4757732bdd2e03e7517059374800e579991f53067a73c175c442e8fab935c568",
         "format": "addon-declaration/0.2",
         "state": "valid"
       },
       "inForce": {
         "source": "pointer",
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/symmartys/by-hash/50c60cb861dbfb3d15ed231c60e394579d1d89183b23c66f88b1785cb5c75866.json",
-        "hash": "sha256:50c60cb861dbfb3d15ed231c60e394579d1d89183b23c66f88b1785cb5c75866",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/symmartys/by-hash/4757732bdd2e03e7517059374800e579991f53067a73c175c442e8fab935c568.json",
+        "hash": "sha256:4757732bdd2e03e7517059374800e579991f53067a73c175c442e8fab935c568",
         "format": "addon-declaration/0.2",
         "state": "valid"
       },
       "declaration": {
         "of": "in_force",
-        "issuedAt": "2026-12-14T15:03:09Z",
-        "expiresAt": "2027-06-12T15:03:09Z",
+        "issuedAt": "2027-01-01T16:54:33Z",
+        "expiresAt": "2027-06-30T16:54:33Z",
         "keyMethod": "http",
         "keyDomain": "modelmarket.dev",
         "keyId": "sha256:caff01d70193e8c6bd7e2eefd007705f5a6a0e29a48b479d5eec0a21f1ffffa2",
@@ -2701,7 +2702,7 @@
       },
       "newer": [
         {
-          "path": "versions/1.0.11.json",
+          "path": "versions/1.0.12.json",
           "result": "absent",
           "hash": null,
           "format": null,
@@ -2717,9 +2718,9 @@
       ],
       "chain": [
         {
-          "hash": "sha256:50c60cb861dbfb3d15ed231c60e394579d1d89183b23c66f88b1785cb5c75866",
+          "hash": "sha256:4757732bdd2e03e7517059374800e579991f53067a73c175c442e8fab935c568",
           "format": "addon-declaration/0.2",
-          "issuedAt": "2026-12-14T15:03:09Z"
+          "issuedAt": "2027-01-01T16:54:33Z"
         }
       ],
       "checked": [
@@ -2740,7 +2741,7 @@
           "purpose": "registry listing",
           "method": "GET",
           "rpc": null,
-          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fsymmartys/versions/1.0.11",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fsymmartys/versions/1.0.12",
           "status": 200,
           "error": null
         },
@@ -2748,7 +2749,7 @@
           "purpose": "declaration named by the listing",
           "method": "GET",
           "rpc": null,
-          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/symmartys/by-hash/50c60cb861dbfb3d15ed231c60e394579d1d89183b23c66f88b1785cb5c75866.json",
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/symmartys/by-hash/4757732bdd2e03e7517059374800e579991f53067a73c175c442e8fab935c568.json",
           "status": 200,
           "error": null
         },
@@ -2761,10 +2762,10 @@
           "error": null
         },
         {
-          "purpose": "newer declaration (versions/1.0.11.json)",
+          "purpose": "newer declaration (versions/1.0.12.json)",
           "method": "GET",
           "rpc": null,
-          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/symmartys/versions/1.0.11.json",
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/symmartys/versions/1.0.12.json",
           "status": 404,
           "error": null
         },
@@ -2788,41 +2789,41 @@
     },
     {
       "name": "dev.modelmarket/weather",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "title": "Live weather and air quality (GAIA)",
       "description": "Weather, air quality and nearest live sensors anywhere, each with a signed receipt. Free, no key.",
-      "websiteUrl": "https://modelmarket.dev/tools/",
-      "publishedAt": "2026-12-14T15:04:56.600387Z",
+      "websiteUrl": "https://modelmarket.dev/tools/mcp?from=registry#weather",
+      "publishedAt": "2027-01-01T16:58:51.543999Z",
       "registryStatus": "active",
-      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fweather/versions/1.0.2",
+      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fweather/versions/1.0.3",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:54:31.269Z",
-      "durationMs": 1744,
+      "checkedAt": "2027-01-02T13:35:41.848Z",
+      "durationMs": 1082,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
       "reasons": [],
       "pointer": {
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/weather/by-hash/b7f562a43adda0df082458fb871f7b7113f929916f8c57f40f348493ac67375c.json",
-        "hash": "sha256:b7f562a43adda0df082458fb871f7b7113f929916f8c57f40f348493ac67375c"
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/weather/by-hash/c1c118447dce86ae58270c0fdca9a0242e4f04926e144182ceb066a3e509be52.json",
+        "hash": "sha256:c1c118447dce86ae58270c0fdca9a0242e4f04926e144182ceb066a3e509be52"
       },
       "declarationNamed": {
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/weather/by-hash/b7f562a43adda0df082458fb871f7b7113f929916f8c57f40f348493ac67375c.json",
-        "hash": "sha256:b7f562a43adda0df082458fb871f7b7113f929916f8c57f40f348493ac67375c",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/weather/by-hash/c1c118447dce86ae58270c0fdca9a0242e4f04926e144182ceb066a3e509be52.json",
+        "hash": "sha256:c1c118447dce86ae58270c0fdca9a0242e4f04926e144182ceb066a3e509be52",
         "format": "addon-declaration/0.2",
         "state": "valid"
       },
       "inForce": {
         "source": "pointer",
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/weather/by-hash/b7f562a43adda0df082458fb871f7b7113f929916f8c57f40f348493ac67375c.json",
-        "hash": "sha256:b7f562a43adda0df082458fb871f7b7113f929916f8c57f40f348493ac67375c",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/weather/by-hash/c1c118447dce86ae58270c0fdca9a0242e4f04926e144182ceb066a3e509be52.json",
+        "hash": "sha256:c1c118447dce86ae58270c0fdca9a0242e4f04926e144182ceb066a3e509be52",
         "format": "addon-declaration/0.2",
         "state": "valid"
       },
       "declaration": {
         "of": "in_force",
-        "issuedAt": "2026-12-14T15:03:09Z",
-        "expiresAt": "2027-06-12T15:03:09Z",
+        "issuedAt": "2027-01-01T16:54:33Z",
+        "expiresAt": "2027-06-30T16:54:33Z",
         "keyMethod": "http",
         "keyDomain": "modelmarket.dev",
         "keyId": "sha256:caff01d70193e8c6bd7e2eefd007705f5a6a0e29a48b479d5eec0a21f1ffffa2",
@@ -2864,7 +2865,7 @@
       },
       "newer": [
         {
-          "path": "versions/1.0.2.json",
+          "path": "versions/1.0.3.json",
           "result": "absent",
           "hash": null,
           "format": null,
@@ -2880,9 +2881,9 @@
       ],
       "chain": [
         {
-          "hash": "sha256:b7f562a43adda0df082458fb871f7b7113f929916f8c57f40f348493ac67375c",
+          "hash": "sha256:c1c118447dce86ae58270c0fdca9a0242e4f04926e144182ceb066a3e509be52",
           "format": "addon-declaration/0.2",
-          "issuedAt": "2026-12-14T15:03:09Z"
+          "issuedAt": "2027-01-01T16:54:33Z"
         }
       ],
       "checked": [
@@ -2903,7 +2904,7 @@
           "purpose": "registry listing",
           "method": "GET",
           "rpc": null,
-          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fweather/versions/1.0.2",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fweather/versions/1.0.3",
           "status": 200,
           "error": null
         },
@@ -2911,7 +2912,7 @@
           "purpose": "declaration named by the listing",
           "method": "GET",
           "rpc": null,
-          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/weather/by-hash/b7f562a43adda0df082458fb871f7b7113f929916f8c57f40f348493ac67375c.json",
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/weather/by-hash/c1c118447dce86ae58270c0fdca9a0242e4f04926e144182ceb066a3e509be52.json",
           "status": 200,
           "error": null
         },
@@ -2924,10 +2925,10 @@
           "error": null
         },
         {
-          "purpose": "newer declaration (versions/1.0.2.json)",
+          "purpose": "newer declaration (versions/1.0.3.json)",
           "method": "GET",
           "rpc": null,
-          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/weather/versions/1.0.2.json",
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/weather/versions/1.0.3.json",
           "status": 404,
           "error": null
         },
@@ -2951,41 +2952,41 @@
     },
     {
       "name": "dev.modelmarket/x402-jobs",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "title": "Transcription and FMCSA carrier checks via x402",
       "description": "Quote a transcript from a media URL or an FMCSA lookup by USDOT or MC. Pay providers in Base USDC.",
-      "websiteUrl": "https://modelmarket.dev/tools/mcp#x402",
-      "publishedAt": "2026-12-26T18:43:08.112176Z",
+      "websiteUrl": "https://modelmarket.dev/tools/mcp?from=registry#x402",
+      "publishedAt": "2027-01-02T10:16:43.744262Z",
       "registryStatus": "active",
-      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fx402-jobs/versions/1.0.2",
+      "registryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fx402-jobs/versions/1.0.3",
       "pointerInList": true,
-      "checkedAt": "2027-01-01T14:54:33.014Z",
-      "durationMs": 1854,
+      "checkedAt": "2027-01-02T13:35:42.931Z",
+      "durationMs": 1308,
       "attempts": 1,
       "state": "verified",
       "exitCode": 0,
       "reasons": [],
       "pointer": {
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/x402-jobs/by-hash/356962339e8704a77219deb8b0dfeb2c9c7b9139833c24fd91dd2115ca5664f1.json",
-        "hash": "sha256:356962339e8704a77219deb8b0dfeb2c9c7b9139833c24fd91dd2115ca5664f1"
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/x402-jobs/by-hash/2650c33380211b95c35a0502df4ce2d9de5ab48b767ddcfa2ef6a43d6c021f1f.json",
+        "hash": "sha256:2650c33380211b95c35a0502df4ce2d9de5ab48b767ddcfa2ef6a43d6c021f1f"
       },
       "declarationNamed": {
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/x402-jobs/by-hash/356962339e8704a77219deb8b0dfeb2c9c7b9139833c24fd91dd2115ca5664f1.json",
-        "hash": "sha256:356962339e8704a77219deb8b0dfeb2c9c7b9139833c24fd91dd2115ca5664f1",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/x402-jobs/by-hash/2650c33380211b95c35a0502df4ce2d9de5ab48b767ddcfa2ef6a43d6c021f1f.json",
+        "hash": "sha256:2650c33380211b95c35a0502df4ce2d9de5ab48b767ddcfa2ef6a43d6c021f1f",
         "format": "addon-declaration/0.2",
         "state": "valid"
       },
       "inForce": {
         "source": "pointer",
-        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/x402-jobs/by-hash/356962339e8704a77219deb8b0dfeb2c9c7b9139833c24fd91dd2115ca5664f1.json",
-        "hash": "sha256:356962339e8704a77219deb8b0dfeb2c9c7b9139833c24fd91dd2115ca5664f1",
+        "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/x402-jobs/by-hash/2650c33380211b95c35a0502df4ce2d9de5ab48b767ddcfa2ef6a43d6c021f1f.json",
+        "hash": "sha256:2650c33380211b95c35a0502df4ce2d9de5ab48b767ddcfa2ef6a43d6c021f1f",
         "format": "addon-declaration/0.2",
         "state": "valid"
       },
       "declaration": {
         "of": "in_force",
-        "issuedAt": "2026-12-26T18:39:22Z",
-        "expiresAt": "2027-06-24T18:39:22Z",
+        "issuedAt": "2027-01-02T09:58:00Z",
+        "expiresAt": "2027-07-01T09:58:00Z",
         "keyMethod": "http",
         "keyDomain": "modelmarket.dev",
         "keyId": "sha256:caff01d70193e8c6bd7e2eefd007705f5a6a0e29a48b479d5eec0a21f1ffffa2",
@@ -3027,7 +3028,7 @@
       },
       "newer": [
         {
-          "path": "versions/1.0.2.json",
+          "path": "versions/1.0.3.json",
           "result": "absent",
           "hash": null,
           "format": null,
@@ -3043,9 +3044,9 @@
       ],
       "chain": [
         {
-          "hash": "sha256:356962339e8704a77219deb8b0dfeb2c9c7b9139833c24fd91dd2115ca5664f1",
+          "hash": "sha256:2650c33380211b95c35a0502df4ce2d9de5ab48b767ddcfa2ef6a43d6c021f1f",
           "format": "addon-declaration/0.2",
-          "issuedAt": "2026-12-26T18:39:22Z"
+          "issuedAt": "2027-01-02T09:58:00Z"
         }
       ],
       "checked": [
@@ -3066,7 +3067,7 @@
           "purpose": "registry listing",
           "method": "GET",
           "rpc": null,
-          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fx402-jobs/versions/1.0.2",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/dev.modelmarket%2Fx402-jobs/versions/1.0.3",
           "status": 200,
           "error": null
         },
@@ -3074,7 +3075,7 @@
           "purpose": "declaration named by the listing",
           "method": "GET",
           "rpc": null,
-          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/x402-jobs/by-hash/356962339e8704a77219deb8b0dfeb2c9c7b9139833c24fd91dd2115ca5664f1.json",
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/x402-jobs/by-hash/2650c33380211b95c35a0502df4ce2d9de5ab48b767ddcfa2ef6a43d6c021f1f.json",
           "status": 200,
           "error": null
         },
@@ -3087,10 +3088,10 @@
           "error": null
         },
         {
-          "purpose": "newer declaration (versions/1.0.2.json)",
+          "purpose": "newer declaration (versions/1.0.3.json)",
           "method": "GET",
           "rpc": null,
-          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/x402-jobs/versions/1.0.2.json",
+          "url": "https://modelmarket.dev/.well-known/addon-declaration/dev.modelmarket/x402-jobs/versions/1.0.3.json",
           "status": 404,
           "error": null
         },
